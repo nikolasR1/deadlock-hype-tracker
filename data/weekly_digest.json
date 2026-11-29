@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-11-28T14:41:14.818644Z",
-  "computed_at": "2026-11-28",
+  "generated_at": "2026-11-29T14:41:45.141876Z",
+  "computed_at": "2026-11-29",
   "top_anomalies": [
     {
       "hero_name": "Violet",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.9527,
-      "avg_sentiment": -0.0251,
-      "win_rate_delta": 0.7776,
-      "mention_count": 12,
+      "overreaction_score": -3.2152,
+      "avg_sentiment": -0.1354,
+      "win_rate_delta": 1.1009,
+      "mention_count": 10,
       "sample_quote": "I don't know if it's just me and that I might have some weird special interest with typography, or if Deadlock's typography design is just that damn spectacular — it's straight up addicting. The English versions are already so good, but what's more fun to dissect are the iterations in other language"
     },
     {
-      "hero_name": "Wraith",
+      "hero_name": "Ivy",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.6491,
-      "avg_sentiment": 0.2038,
-      "win_rate_delta": -0.7507,
-      "mention_count": 45,
-      "sample_quote": "I don't know if it's just me and that I might have some weird special interest with typography, or if Deadlock's typography design is just that damn spectacular — it's straight up addicting. The English versions are already so good, but what's more fun to dissect are the iterations in other language"
+      "overreaction_score": 2.8981,
+      "avg_sentiment": 0.4833,
+      "win_rate_delta": -0.6039,
+      "mention_count": 18,
+      "sample_quote": "You learn the same way everyone else does, by getting your face bashed in long enough. It is not necessary a fun process, you have to have the attitude that you will persist and learn and then win.\n\nHere's a no bullshit guide at getting good.  \n  \nCreate a small pool of heros that can carry the game"
     },
     {
-      "hero_name": "Vindicta",
-      "quadrant": "Placebo Nerf",
-      "overreaction_score": -2.453,
-      "avg_sentiment": -0.1836,
-      "win_rate_delta": 0.1459,
-      "mention_count": 18,
-      "sample_quote": "Bepbop kit is simply too much, the guy has a hook which is way better than stuff like paradox swap to confirm kills and requires the bare minimum aim to use since its extremely fast and doesnt reposition the user, for some reason its on a 23s cooldown on base, if upgraded to the Max it goes to 11,5 "
+      "hero_name": "Paige",
+      "quadrant": "Legitimately Gutted",
+      "overreaction_score": -2.4384,
+      "avg_sentiment": -0.3367,
+      "win_rate_delta": -0.1083,
+      "mention_count": 12,
+      "sample_quote": "\"CONTEXT\"\n\nCinnamon is a pole dance (we assume) that works at Pole Palace which Vyper visits \n\nBryce is Paige's brother(which we don't know how many years younger he is to Paige )who was kicked out of their home by his parents because he tried practicing dangerous magic and has gone missing for year"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Vindicta",
+      "hero_name": "Graves",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -2.453,
-      "avg_sentiment": -0.1836,
-      "win_rate_delta": 0.1459,
-      "mention_count": 18,
-      "sample_quote": "Bepbop kit is simply too much, the guy has a hook which is way better than stuff like paradox swap to confirm kills and requires the bare minimum aim to use since its extremely fast and doesnt reposition the user, for some reason its on a 23s cooldown on base, if upgraded to the Max it goes to 11,5 "
+      "overreaction_score": -1.6105,
+      "avg_sentiment": -0.155,
+      "win_rate_delta": 0.0079,
+      "mention_count": 39,
+      "sample_quote": "Hello everyone I used to dabble in Deadlock here and there, but it never really got too serious since there's always more games for me to play , but I always had it in my mind since it's definitely a quality game and unlike League actually fun to play. This update to camps, the new heroes, the lane "
     },
     "Sleeper Buff": {
       "hero_name": "Violet",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.9527,
-      "avg_sentiment": -0.0251,
-      "win_rate_delta": 0.7776,
-      "mention_count": 12,
+      "overreaction_score": -3.2152,
+      "avg_sentiment": -0.1354,
+      "win_rate_delta": 1.1009,
+      "mention_count": 10,
       "sample_quote": "I don't know if it's just me and that I might have some weird special interest with typography, or if Deadlock's typography design is just that damn spectacular — it's straight up addicting. The English versions are already so good, but what's more fun to dissect are the iterations in other language"
     },
     "Justified Hype": {
-      "hero_name": "Wraith",
+      "hero_name": "Ivy",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.6491,
-      "avg_sentiment": 0.2038,
-      "win_rate_delta": -0.7507,
-      "mention_count": 45,
-      "sample_quote": "I don't know if it's just me and that I might have some weird special interest with typography, or if Deadlock's typography design is just that damn spectacular — it's straight up addicting. The English versions are already so good, but what's more fun to dissect are the iterations in other language"
+      "overreaction_score": 2.8981,
+      "avg_sentiment": 0.4833,
+      "win_rate_delta": -0.6039,
+      "mention_count": 18,
+      "sample_quote": "You learn the same way everyone else does, by getting your face bashed in long enough. It is not necessary a fun process, you have to have the attitude that you will persist and learn and then win.\n\nHere's a no bullshit guide at getting good.  \n  \nCreate a small pool of heros that can carry the game"
     },
     "Legitimately Gutted": {
       "hero_name": "Paige",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": -2.3478,
-      "avg_sentiment": -0.2688,
-      "win_rate_delta": -0.1306,
-      "mention_count": 11,
-      "sample_quote": "I’ve also been annoyed with it but I decided to actually test it, here’s my results:\n\nAbrams - doesn't get it back  \nApollo - doesn't get it back  \nBaba - doesn't get it back  \nBebop - gets it back as long as beam hasn't started yet      \nBilly - doesn't cancel it, doesn't get it back  \nCalico - doe"
+      "overreaction_score": -2.4384,
+      "avg_sentiment": -0.3367,
+      "win_rate_delta": -0.1083,
+      "mention_count": 12,
+      "sample_quote": "\"CONTEXT\"\n\nCinnamon is a pole dance (we assume) that works at Pole Palace which Vyper visits \n\nBryce is Paige's brother(which we don't know how many years younger he is to Paige )who was kicked out of their home by his parents because he tried practicing dangerous magic and has gone missing for year"
     }
   }
 }
