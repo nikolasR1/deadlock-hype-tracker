@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-11-29T14:41:45.141876Z",
-  "computed_at": "2026-11-29",
+  "generated_at": "2026-11-30T17:39:47.890450Z",
+  "computed_at": "2026-11-30",
   "top_anomalies": [
-    {
-      "hero_name": "Violet",
-      "quadrant": "Sleeper Buff",
-      "overreaction_score": -3.2152,
-      "avg_sentiment": -0.1354,
-      "win_rate_delta": 1.1009,
-      "mention_count": 10,
-      "sample_quote": "I don't know if it's just me and that I might have some weird special interest with typography, or if Deadlock's typography design is just that damn spectacular — it's straight up addicting. The English versions are already so good, but what's more fun to dissect are the iterations in other language"
-    },
     {
       "hero_name": "Ivy",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.8981,
-      "avg_sentiment": 0.4833,
-      "win_rate_delta": -0.6039,
-      "mention_count": 18,
+      "overreaction_score": 2.7419,
+      "avg_sentiment": 0.4503,
+      "win_rate_delta": -0.6643,
+      "mention_count": 16,
       "sample_quote": "You learn the same way everyone else does, by getting your face bashed in long enough. It is not necessary a fun process, you have to have the attitude that you will persist and learn and then win.\n\nHere's a no bullshit guide at getting good.  \n  \nCreate a small pool of heros that can carry the game"
     },
     {
+      "hero_name": "Apollo",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 2.4603,
+      "avg_sentiment": 0.3275,
+      "win_rate_delta": -1.1048,
+      "mention_count": 35,
+      "sample_quote": "I don't know if it's just me and that I might have some weird special interest with typography, or if Deadlock's typography design is just that damn spectacular — it's straight up addicting. The English versions are already so good, but what's more fun to dissect are the iterations in other language"
+    },
+    {
       "hero_name": "Paige",
-      "quadrant": "Legitimately Gutted",
-      "overreaction_score": -2.4384,
-      "avg_sentiment": -0.3367,
-      "win_rate_delta": -0.1083,
-      "mention_count": 12,
+      "quadrant": "Placebo Nerf",
+      "overreaction_score": -2.3967,
+      "avg_sentiment": -0.272,
+      "win_rate_delta": 0.0064,
+      "mention_count": 10,
       "sample_quote": "\"CONTEXT\"\n\nCinnamon is a pole dance (we assume) that works at Pole Palace which Vyper visits \n\nBryce is Paige's brother(which we don't know how many years younger he is to Paige )who was kicked out of their home by his parents because he tried practicing dangerous magic and has gone missing for year"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Graves",
+      "hero_name": "Paige",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -1.6105,
-      "avg_sentiment": -0.155,
-      "win_rate_delta": 0.0079,
-      "mention_count": 39,
-      "sample_quote": "Hello everyone I used to dabble in Deadlock here and there, but it never really got too serious since there's always more games for me to play , but I always had it in my mind since it's definitely a quality game and unlike League actually fun to play. This update to camps, the new heroes, the lane "
+      "overreaction_score": -2.3967,
+      "avg_sentiment": -0.272,
+      "win_rate_delta": 0.0064,
+      "mention_count": 10,
+      "sample_quote": "\"CONTEXT\"\n\nCinnamon is a pole dance (we assume) that works at Pole Palace which Vyper visits \n\nBryce is Paige's brother(which we don't know how many years younger he is to Paige )who was kicked out of their home by his parents because he tried practicing dangerous magic and has gone missing for year"
     },
     "Sleeper Buff": {
-      "hero_name": "Violet",
+      "hero_name": "Warden",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -3.2152,
-      "avg_sentiment": -0.1354,
-      "win_rate_delta": 1.1009,
-      "mention_count": 10,
-      "sample_quote": "I don't know if it's just me and that I might have some weird special interest with typography, or if Deadlock's typography design is just that damn spectacular — it's straight up addicting. The English versions are already so good, but what's more fun to dissect are the iterations in other language"
+      "overreaction_score": -2.3586,
+      "avg_sentiment": 0.1322,
+      "win_rate_delta": 2.2904,
+      "mention_count": 4,
+      "sample_quote": "When characters like Vyper, Sinclair, or Warden get their major visual redesigns, would you want a skin that reverts the design to the beta versions? Or at least a cleaned up version that is an homage to the originals, not an exact port of rough models like Sinclair's? \n\nIf Warden ends up being a la"
     },
     "Justified Hype": {
       "hero_name": "Ivy",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.8981,
-      "avg_sentiment": 0.4833,
-      "win_rate_delta": -0.6039,
-      "mention_count": 18,
+      "overreaction_score": 2.7419,
+      "avg_sentiment": 0.4503,
+      "win_rate_delta": -0.6643,
+      "mention_count": 16,
       "sample_quote": "You learn the same way everyone else does, by getting your face bashed in long enough. It is not necessary a fun process, you have to have the attitude that you will persist and learn and then win.\n\nHere's a no bullshit guide at getting good.  \n  \nCreate a small pool of heros that can carry the game"
     },
     "Legitimately Gutted": {
-      "hero_name": "Paige",
+      "hero_name": "Wraith",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": -2.4384,
-      "avg_sentiment": -0.3367,
-      "win_rate_delta": -0.1083,
-      "mention_count": 12,
-      "sample_quote": "\"CONTEXT\"\n\nCinnamon is a pole dance (we assume) that works at Pole Palace which Vyper visits \n\nBryce is Paige's brother(which we don't know how many years younger he is to Paige )who was kicked out of their home by his parents because he tried practicing dangerous magic and has gone missing for year"
+      "overreaction_score": 2.2654,
+      "avg_sentiment": 0.1175,
+      "win_rate_delta": -2.1271,
+      "mention_count": 34,
+      "sample_quote": "I don't know if it's just me and that I might have some weird special interest with typography, or if Deadlock's typography design is just that damn spectacular — it's straight up addicting. The English versions are already so good, but what's more fun to dissect are the iterations in other language"
     }
   }
 }
