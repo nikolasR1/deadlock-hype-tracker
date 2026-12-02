@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-11-30T17:39:47.890450Z",
-  "computed_at": "2026-11-30",
+  "generated_at": "2026-12-02T00:38:02.629061Z",
+  "computed_at": "2026-12-02",
   "top_anomalies": [
     {
-      "hero_name": "Ivy",
-      "quadrant": "Justified Hype",
-      "overreaction_score": 2.7419,
-      "avg_sentiment": 0.4503,
-      "win_rate_delta": -0.6643,
-      "mention_count": 16,
-      "sample_quote": "You learn the same way everyone else does, by getting your face bashed in long enough. It is not necessary a fun process, you have to have the attitude that you will persist and learn and then win.\n\nHere's a no bullshit guide at getting good.  \n  \nCreate a small pool of heros that can carry the game"
+      "hero_name": "Warden",
+      "quadrant": "Sleeper Buff",
+      "overreaction_score": -2.7905,
+      "avg_sentiment": -0.0228,
+      "win_rate_delta": 2.626,
+      "mention_count": 5,
+      "sample_quote": "Colonel Buck Vance, commander of the USAS Black Opal \n\nAn airship that took part in a war basically forgotten by most of the youth old enough to be retired. Hell that's what most of his superiors want, but for him, war was all he ever knew outside of the family he loved dearly. His son was a guard a"
     },
     {
-      "hero_name": "Apollo",
-      "quadrant": "Justified Hype",
-      "overreaction_score": 2.4603,
-      "avg_sentiment": 0.3275,
-      "win_rate_delta": -1.1048,
-      "mention_count": 35,
-      "sample_quote": "I don't know if it's just me and that I might have some weird special interest with typography, or if Deadlock's typography design is just that damn spectacular — it's straight up addicting. The English versions are already so good, but what's more fun to dissect are the iterations in other language"
-    },
-    {
-      "hero_name": "Paige",
-      "quadrant": "Placebo Nerf",
-      "overreaction_score": -2.3967,
-      "avg_sentiment": -0.272,
-      "win_rate_delta": 0.0064,
+      "hero_name": "Violet",
+      "quadrant": "Sleeper Buff",
+      "overreaction_score": -2.4603,
+      "avg_sentiment": -0.139,
+      "win_rate_delta": 1.3547,
       "mention_count": 10,
-      "sample_quote": "\"CONTEXT\"\n\nCinnamon is a pole dance (we assume) that works at Pole Palace which Vyper visits \n\nBryce is Paige's brother(which we don't know how many years younger he is to Paige )who was kicked out of their home by his parents because he tried practicing dangerous magic and has gone missing for year"
+      "sample_quote": "I though abt making him a native american breed, but non of them captured his angry old man energy. I came across a pic of a Hamiltonstövare and was like thats so him. Tho idk if I captured that energy in my drawing. Also I wanted to give white hair on the face like most old dogs, but i think here i"
+    },
+    {
+      "hero_name": "Vindicta",
+      "quadrant": "Sleeper Buff",
+      "overreaction_score": -2.4172,
+      "avg_sentiment": -0.2146,
+      "win_rate_delta": 0.7504,
+      "mention_count": 11,
+      "sample_quote": "Bepbop kit is simply too much, the guy has a hook which is way better than stuff like paradox swap to confirm kills and requires the bare minimum aim to use since its extremely fast and doesnt reposition the user, for some reason its on a 23s cooldown on base, if upgraded to the Max it goes to 11,5 "
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
       "hero_name": "Paige",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -2.3967,
-      "avg_sentiment": -0.272,
-      "win_rate_delta": 0.0064,
-      "mention_count": 10,
-      "sample_quote": "\"CONTEXT\"\n\nCinnamon is a pole dance (we assume) that works at Pole Palace which Vyper visits \n\nBryce is Paige's brother(which we don't know how many years younger he is to Paige )who was kicked out of their home by his parents because he tried practicing dangerous magic and has gone missing for year"
+      "overreaction_score": -0.2748,
+      "avg_sentiment": 0.0916,
+      "win_rate_delta": 0.1929,
+      "mention_count": 28,
+      "sample_quote": "Coming out of Tag Along with a heavy swing is one of my favorite parts of playing Rem. Abrams burns his parry on my teammate; I hop off their shoulder, smack him, then dome him with the pillow and send him flying. Feels so good. I’ve also hopped off a perfectly safe shoulder thinking “there’s no way"
     },
     "Sleeper Buff": {
       "hero_name": "Warden",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.3586,
-      "avg_sentiment": 0.1322,
-      "win_rate_delta": 2.2904,
-      "mention_count": 4,
-      "sample_quote": "When characters like Vyper, Sinclair, or Warden get their major visual redesigns, would you want a skin that reverts the design to the beta versions? Or at least a cleaned up version that is an homage to the originals, not an exact port of rough models like Sinclair's? \n\nIf Warden ends up being a la"
+      "overreaction_score": -2.7905,
+      "avg_sentiment": -0.0228,
+      "win_rate_delta": 2.626,
+      "mention_count": 5,
+      "sample_quote": "Colonel Buck Vance, commander of the USAS Black Opal \n\nAn airship that took part in a war basically forgotten by most of the youth old enough to be retired. Hell that's what most of his superiors want, but for him, war was all he ever knew outside of the family he loved dearly. His son was a guard a"
     },
     "Justified Hype": {
       "hero_name": "Ivy",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.7419,
-      "avg_sentiment": 0.4503,
-      "win_rate_delta": -0.6643,
-      "mention_count": 16,
+      "overreaction_score": 2.334,
+      "avg_sentiment": 0.418,
+      "win_rate_delta": -0.8232,
+      "mention_count": 22,
       "sample_quote": "You learn the same way everyone else does, by getting your face bashed in long enough. It is not necessary a fun process, you have to have the attitude that you will persist and learn and then win.\n\nHere's a no bullshit guide at getting good.  \n  \nCreate a small pool of heros that can carry the game"
     },
     "Legitimately Gutted": {
-      "hero_name": "Wraith",
+      "hero_name": "Baba",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 2.2654,
-      "avg_sentiment": 0.1175,
-      "win_rate_delta": -2.1271,
-      "mention_count": 34,
-      "sample_quote": "I don't know if it's just me and that I might have some weird special interest with typography, or if Deadlock's typography design is just that damn spectacular — it's straight up addicting. The English versions are already so good, but what's more fun to dissect are the iterations in other language"
+      "overreaction_score": 2.2816,
+      "avg_sentiment": 0.037,
+      "win_rate_delta": -3.5187,
+      "mention_count": 32,
+      "sample_quote": "(I was gonna tag this as fanart but no art of him!)\n\nFor the past few weeks I've been working on a Deadlock OC. His name is Compass Robison.\n\nLore: His lore is that he's a student at Blackmore. As a kid he found two dragon eggs. (I have multiple ideas on how he got them but haven't picked one I'm 10"
     }
   }
 }
