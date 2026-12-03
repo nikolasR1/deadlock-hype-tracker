@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-02T00:38:02.629061Z",
-  "computed_at": "2026-12-02",
+  "generated_at": "2026-12-03T05:49:57.963689Z",
+  "computed_at": "2026-12-03",
   "top_anomalies": [
-    {
-      "hero_name": "Warden",
-      "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.7905,
-      "avg_sentiment": -0.0228,
-      "win_rate_delta": 2.626,
-      "mention_count": 5,
-      "sample_quote": "Colonel Buck Vance, commander of the USAS Black Opal \n\nAn airship that took part in a war basically forgotten by most of the youth old enough to be retired. Hell that's what most of his superiors want, but for him, war was all he ever knew outside of the family he loved dearly. His son was a guard a"
-    },
-    {
-      "hero_name": "Violet",
-      "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.4603,
-      "avg_sentiment": -0.139,
-      "win_rate_delta": 1.3547,
-      "mention_count": 10,
-      "sample_quote": "I though abt making him a native american breed, but non of them captured his angry old man energy. I came across a pic of a Hamiltonstövare and was like thats so him. Tho idk if I captured that energy in my drawing. Also I wanted to give white hair on the face like most old dogs, but i think here i"
-    },
     {
       "hero_name": "Vindicta",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.4172,
-      "avg_sentiment": -0.2146,
-      "win_rate_delta": 0.7504,
-      "mention_count": 11,
-      "sample_quote": "Bepbop kit is simply too much, the guy has a hook which is way better than stuff like paradox swap to confirm kills and requires the bare minimum aim to use since its extremely fast and doesnt reposition the user, for some reason its on a 23s cooldown on base, if upgraded to the Max it goes to 11,5 "
+      "overreaction_score": -3.6895,
+      "avg_sentiment": -0.5012,
+      "win_rate_delta": 0.7877,
+      "mention_count": 8,
+      "sample_quote": "I had one game where two people on my team bought it. A mirage and a holliday. Now the holliday was laning with me and we lost miserably. I was playing vindicta. Would get the enemy really low and nearly killed but there was no follow up. They were not even shooting the enemies at all or dealing any"
+    },
+    {
+      "hero_name": "Kelvin",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 3.312,
+      "avg_sentiment": 0.2591,
+      "win_rate_delta": -3.6098,
+      "mention_count": 23,
+      "sample_quote": "Huge upgrade from what we have now, his face feels weird but thats maybe the artstyle.\n\nOn the other hand, I would like Kelvin's final design to be a bit more unique and \"heroic\" (tho thats not exactly the word Im really looking for), since he is kind of a celebrity and also a full on adventurer and"
+    },
+    {
+      "hero_name": "Ivy",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 2.2529,
+      "avg_sentiment": 0.3558,
+      "win_rate_delta": -0.9144,
+      "mention_count": 13,
+      "sample_quote": "I struggle as support characters (Rem, Nurse Harrow) so I decided to try these boys. I'm not sure what exact role they fill but I'm having some success.\n\nI really like learning. My main goal is to be as helpful to the team as possible. I was thinking which of these had the highest ceiling. Kelvin se"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Paige",
+      "hero_name": "Solomon",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -0.2748,
-      "avg_sentiment": 0.0916,
-      "win_rate_delta": 0.1929,
-      "mention_count": 28,
-      "sample_quote": "Coming out of Tag Along with a heavy swing is one of my favorite parts of playing Rem. Abrams burns his parry on my teammate; I hop off their shoulder, smack him, then dome him with the pillow and send him flying. Feels so good. I’ve also hopped off a perfectly safe shoulder thinking “there’s no way"
+      "overreaction_score": -0.8315,
+      "avg_sentiment": -0.036,
+      "win_rate_delta": 0.4775,
+      "mention_count": 19,
+      "sample_quote": "*Hi! This is my first time using reddit again in like 10 years or something, I don't even know, but I thought I should post this here as I feel ya'll would get a kick out of it :). Introducing Craig! Below is a description, and you can view the thread link here for a further dive into his specifics."
     },
     "Sleeper Buff": {
-      "hero_name": "Warden",
+      "hero_name": "Vindicta",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.7905,
-      "avg_sentiment": -0.0228,
-      "win_rate_delta": 2.626,
-      "mention_count": 5,
-      "sample_quote": "Colonel Buck Vance, commander of the USAS Black Opal \n\nAn airship that took part in a war basically forgotten by most of the youth old enough to be retired. Hell that's what most of his superiors want, but for him, war was all he ever knew outside of the family he loved dearly. His son was a guard a"
+      "overreaction_score": -3.6895,
+      "avg_sentiment": -0.5012,
+      "win_rate_delta": 0.7877,
+      "mention_count": 8,
+      "sample_quote": "I had one game where two people on my team bought it. A mirage and a holliday. Now the holliday was laning with me and we lost miserably. I was playing vindicta. Would get the enemy really low and nearly killed but there was no follow up. They were not even shooting the enemies at all or dealing any"
     },
     "Justified Hype": {
-      "hero_name": "Ivy",
+      "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.334,
-      "avg_sentiment": 0.418,
-      "win_rate_delta": -0.8232,
-      "mention_count": 22,
-      "sample_quote": "You learn the same way everyone else does, by getting your face bashed in long enough. It is not necessary a fun process, you have to have the attitude that you will persist and learn and then win.\n\nHere's a no bullshit guide at getting good.  \n  \nCreate a small pool of heros that can carry the game"
+      "overreaction_score": 3.312,
+      "avg_sentiment": 0.2591,
+      "win_rate_delta": -3.6098,
+      "mention_count": 23,
+      "sample_quote": "Huge upgrade from what we have now, his face feels weird but thats maybe the artstyle.\n\nOn the other hand, I would like Kelvin's final design to be a bit more unique and \"heroic\" (tho thats not exactly the word Im really looking for), since he is kind of a celebrity and also a full on adventurer and"
     },
     "Legitimately Gutted": {
-      "hero_name": "Baba",
+      "hero_name": "Lady Geist",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 2.2816,
-      "avg_sentiment": 0.037,
-      "win_rate_delta": -3.5187,
-      "mention_count": 32,
-      "sample_quote": "(I was gonna tag this as fanart but no art of him!)\n\nFor the past few weeks I've been working on a Deadlock OC. His name is Compass Robison.\n\nLore: His lore is that he's a student at Blackmore. As a kid he found two dragon eggs. (I have multiple ideas on how he got them but haven't picked one I'm 10"
+      "overreaction_score": 2.1298,
+      "avg_sentiment": 0.0025,
+      "win_rate_delta": -4.0965,
+      "mention_count": 23,
+      "sample_quote": "Its annoying you have to start every post like this, especially because only like 40% of people read anything past the title, but; i have no difficulty engaging with any of these characters - this is not a post talking about balance or character x is sooo op or whatever.\n\nBut seriously does Victor h"
     }
   }
 }
