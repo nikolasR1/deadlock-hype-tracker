@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-12-03T05:49:57.963689Z",
-  "computed_at": "2026-12-03",
+  "generated_at": "2026-12-04T06:31:54.496686Z",
+  "computed_at": "2026-12-04",
   "top_anomalies": [
-    {
-      "hero_name": "Vindicta",
-      "quadrant": "Sleeper Buff",
-      "overreaction_score": -3.6895,
-      "avg_sentiment": -0.5012,
-      "win_rate_delta": 0.7877,
-      "mention_count": 8,
-      "sample_quote": "I had one game where two people on my team bought it. A mirage and a holliday. Now the holliday was laning with me and we lost miserably. I was playing vindicta. Would get the enemy really low and nearly killed but there was no follow up. They were not even shooting the enemies at all or dealing any"
-    },
     {
       "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.312,
-      "avg_sentiment": 0.2591,
-      "win_rate_delta": -3.6098,
-      "mention_count": 23,
+      "overreaction_score": 4.1325,
+      "avg_sentiment": 0.2998,
+      "win_rate_delta": -4.4417,
+      "mention_count": 21,
       "sample_quote": "Huge upgrade from what we have now, his face feels weird but thats maybe the artstyle.\n\nOn the other hand, I would like Kelvin's final design to be a bit more unique and \"heroic\" (tho thats not exactly the word Im really looking for), since he is kind of a celebrity and also a full on adventurer and"
     },
     {
       "hero_name": "Ivy",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.2529,
-      "avg_sentiment": 0.3558,
-      "win_rate_delta": -0.9144,
-      "mention_count": 13,
+      "overreaction_score": 2.6018,
+      "avg_sentiment": 0.4076,
+      "win_rate_delta": -0.8746,
+      "mention_count": 12,
       "sample_quote": "I struggle as support characters (Rem, Nurse Harrow) so I decided to try these boys. I'm not sure what exact role they fill but I'm having some success.\n\nI really like learning. My main goal is to be as helpful to the team as possible. I was thinking which of these had the highest ceiling. Kelvin se"
+    },
+    {
+      "hero_name": "Drifter",
+      "quadrant": "Sleeper Buff",
+      "overreaction_score": -2.2575,
+      "avg_sentiment": -0.1511,
+      "win_rate_delta": 1.9009,
+      "mention_count": 40,
+      "sample_quote": "Okay a few things. People are being dicks in the replies. Is haze strong? Yeah absolutely. Is she as strong as she seems to you? I peraonally don't think so. When I first started playing the game I felt the same way. But as you learn the game more and learn how to deal with a fed haze, it gets easie"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
       "hero_name": "Solomon",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -0.8315,
-      "avg_sentiment": -0.036,
-      "win_rate_delta": 0.4775,
-      "mention_count": 19,
+      "overreaction_score": -0.8046,
+      "avg_sentiment": -0.063,
+      "win_rate_delta": 0.3217,
+      "mention_count": 17,
       "sample_quote": "*Hi! This is my first time using reddit again in like 10 years or something, I don't even know, but I thought I should post this here as I feel ya'll would get a kick out of it :). Introducing Craig! Below is a description, and you can view the thread link here for a further dive into his specifics."
     },
     "Sleeper Buff": {
-      "hero_name": "Vindicta",
+      "hero_name": "Drifter",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -3.6895,
-      "avg_sentiment": -0.5012,
-      "win_rate_delta": 0.7877,
-      "mention_count": 8,
-      "sample_quote": "I had one game where two people on my team bought it. A mirage and a holliday. Now the holliday was laning with me and we lost miserably. I was playing vindicta. Would get the enemy really low and nearly killed but there was no follow up. They were not even shooting the enemies at all or dealing any"
+      "overreaction_score": -2.2575,
+      "avg_sentiment": -0.1511,
+      "win_rate_delta": 1.9009,
+      "mention_count": 40,
+      "sample_quote": "Okay a few things. People are being dicks in the replies. Is haze strong? Yeah absolutely. Is she as strong as she seems to you? I peraonally don't think so. When I first started playing the game I felt the same way. But as you learn the game more and learn how to deal with a fed haze, it gets easie"
     },
     "Justified Hype": {
       "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.312,
-      "avg_sentiment": 0.2591,
-      "win_rate_delta": -3.6098,
-      "mention_count": 23,
+      "overreaction_score": 4.1325,
+      "avg_sentiment": 0.2998,
+      "win_rate_delta": -4.4417,
+      "mention_count": 21,
       "sample_quote": "Huge upgrade from what we have now, his face feels weird but thats maybe the artstyle.\n\nOn the other hand, I would like Kelvin's final design to be a bit more unique and \"heroic\" (tho thats not exactly the word Im really looking for), since he is kind of a celebrity and also a full on adventurer and"
     },
     "Legitimately Gutted": {
       "hero_name": "Lady Geist",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 2.1298,
-      "avg_sentiment": 0.0025,
-      "win_rate_delta": -4.0965,
-      "mention_count": 23,
+      "overreaction_score": 1.6964,
+      "avg_sentiment": -0.1093,
+      "win_rate_delta": -4.2751,
+      "mention_count": 21,
       "sample_quote": "Its annoying you have to start every post like this, especially because only like 40% of people read anything past the title, but; i have no difficulty engaging with any of these characters - this is not a post talking about balance or character x is sooo op or whatever.\n\nBut seriously does Victor h"
     }
   }
