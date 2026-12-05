@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-04T06:31:54.496686Z",
-  "computed_at": "2026-12-04",
+  "generated_at": "2026-12-05T14:51:28.266231Z",
+  "computed_at": "2026-12-05",
   "top_anomalies": [
     {
       "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 4.1325,
-      "avg_sentiment": 0.2998,
-      "win_rate_delta": -4.4417,
-      "mention_count": 21,
-      "sample_quote": "Huge upgrade from what we have now, his face feels weird but thats maybe the artstyle.\n\nOn the other hand, I would like Kelvin's final design to be a bit more unique and \"heroic\" (tho thats not exactly the word Im really looking for), since he is kind of a celebrity and also a full on adventurer and"
+      "overreaction_score": 5.4144,
+      "avg_sentiment": 0.3682,
+      "win_rate_delta": -5.2429,
+      "mention_count": 13,
+      "sample_quote": "I struggle as support characters (Rem, Nurse Harrow) so I decided to try these boys. I'm not sure what exact role they fill but I'm having some success.\n\nI really like learning. My main goal is to be as helpful to the team as possible. I was thinking which of these had the highest ceiling. Kelvin se"
     },
     {
-      "hero_name": "Ivy",
-      "quadrant": "Justified Hype",
-      "overreaction_score": 2.6018,
-      "avg_sentiment": 0.4076,
-      "win_rate_delta": -0.8746,
+      "hero_name": "Vindicta",
+      "quadrant": "Sleeper Buff",
+      "overreaction_score": -1.9873,
+      "avg_sentiment": -0.2008,
+      "win_rate_delta": 0.3565,
       "mention_count": 12,
-      "sample_quote": "I struggle as support characters (Rem, Nurse Harrow) so I decided to try these boys. I'm not sure what exact role they fill but I'm having some success.\n\nI really like learning. My main goal is to be as helpful to the team as possible. I was thinking which of these had the highest ceiling. Kelvin se"
+      "sample_quote": "I had one game where two people on my team bought it. A mirage and a holliday. Now the holliday was laning with me and we lost miserably. I was playing vindicta. Would get the enemy really low and nearly killed but there was no follow up. They were not even shooting the enemies at all or dealing any"
     },
     {
       "hero_name": "Drifter",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.2575,
-      "avg_sentiment": -0.1511,
-      "win_rate_delta": 1.9009,
-      "mention_count": 40,
+      "overreaction_score": -1.9517,
+      "avg_sentiment": -0.0548,
+      "win_rate_delta": 1.524,
+      "mention_count": 34,
       "sample_quote": "Okay a few things. People are being dicks in the replies. Is haze strong? Yeah absolutely. Is she as strong as she seems to you? I peraonally don't think so. When I first started playing the game I felt the same way. But as you learn the game more and learn how to deal with a fed haze, it gets easie"
     }
   ],
@@ -34,38 +34,38 @@
     "Placebo Nerf": {
       "hero_name": "Solomon",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -0.8046,
-      "avg_sentiment": -0.063,
-      "win_rate_delta": 0.3217,
-      "mention_count": 17,
+      "overreaction_score": -1.5024,
+      "avg_sentiment": -0.1372,
+      "win_rate_delta": 0.2093,
+      "mention_count": 19,
       "sample_quote": "*Hi! This is my first time using reddit again in like 10 years or something, I don't even know, but I thought I should post this here as I feel ya'll would get a kick out of it :). Introducing Craig! Below is a description, and you can view the thread link here for a further dive into his specifics."
     },
     "Sleeper Buff": {
-      "hero_name": "Drifter",
+      "hero_name": "Vindicta",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.2575,
-      "avg_sentiment": -0.1511,
-      "win_rate_delta": 1.9009,
-      "mention_count": 40,
-      "sample_quote": "Okay a few things. People are being dicks in the replies. Is haze strong? Yeah absolutely. Is she as strong as she seems to you? I peraonally don't think so. When I first started playing the game I felt the same way. But as you learn the game more and learn how to deal with a fed haze, it gets easie"
+      "overreaction_score": -1.9873,
+      "avg_sentiment": -0.2008,
+      "win_rate_delta": 0.3565,
+      "mention_count": 12,
+      "sample_quote": "I had one game where two people on my team bought it. A mirage and a holliday. Now the holliday was laning with me and we lost miserably. I was playing vindicta. Would get the enemy really low and nearly killed but there was no follow up. They were not even shooting the enemies at all or dealing any"
     },
     "Justified Hype": {
       "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 4.1325,
-      "avg_sentiment": 0.2998,
-      "win_rate_delta": -4.4417,
-      "mention_count": 21,
-      "sample_quote": "Huge upgrade from what we have now, his face feels weird but thats maybe the artstyle.\n\nOn the other hand, I would like Kelvin's final design to be a bit more unique and \"heroic\" (tho thats not exactly the word Im really looking for), since he is kind of a celebrity and also a full on adventurer and"
+      "overreaction_score": 5.4144,
+      "avg_sentiment": 0.3682,
+      "win_rate_delta": -5.2429,
+      "mention_count": 13,
+      "sample_quote": "I struggle as support characters (Rem, Nurse Harrow) so I decided to try these boys. I'm not sure what exact role they fill but I'm having some success.\n\nI really like learning. My main goal is to be as helpful to the team as possible. I was thinking which of these had the highest ceiling. Kelvin se"
     },
     "Legitimately Gutted": {
-      "hero_name": "Lady Geist",
+      "hero_name": "Deadman Danny",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 1.6964,
-      "avg_sentiment": -0.1093,
-      "win_rate_delta": -4.2751,
-      "mention_count": 21,
-      "sample_quote": "Its annoying you have to start every post like this, especially because only like 40% of people read anything past the title, but; i have no difficulty engaging with any of these characters - this is not a post talking about balance or character x is sooo op or whatever.\n\nBut seriously does Victor h"
+      "overreaction_score": -1.5766,
+      "avg_sentiment": -0.356,
+      "win_rate_delta": -1.5108,
+      "mention_count": 17,
+      "sample_quote": "100% some grand million-step plan on Max's part. Pieces just don't fit. If THE Fairfax wanted someone dead, they'd be dead. If THE Calico wanted to kill someone, she'd finish them off eventually. If none of the above occurred, Danny and McGinnis are loyal enough to choke the lucky little bastard rig"
     }
   }
 }
