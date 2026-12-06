@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-05T14:51:28.266231Z",
-  "computed_at": "2026-12-05",
+  "generated_at": "2026-12-06T14:49:52.047693Z",
+  "computed_at": "2026-12-06",
   "top_anomalies": [
     {
       "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 5.4144,
-      "avg_sentiment": 0.3682,
-      "win_rate_delta": -5.2429,
-      "mention_count": 13,
+      "overreaction_score": 5.9914,
+      "avg_sentiment": 0.3207,
+      "win_rate_delta": -5.845,
+      "mention_count": 12,
       "sample_quote": "I struggle as support characters (Rem, Nurse Harrow) so I decided to try these boys. I'm not sure what exact role they fill but I'm having some success.\n\nI really like learning. My main goal is to be as helpful to the team as possible. I was thinking which of these had the highest ceiling. Kelvin se"
     },
     {
       "hero_name": "Vindicta",
-      "quadrant": "Sleeper Buff",
-      "overreaction_score": -1.9873,
-      "avg_sentiment": -0.2008,
-      "win_rate_delta": 0.3565,
-      "mention_count": 12,
-      "sample_quote": "I had one game where two people on my team bought it. A mirage and a holliday. Now the holliday was laning with me and we lost miserably. I was playing vindicta. Would get the enemy really low and nearly killed but there was no follow up. They were not even shooting the enemies at all or dealing any"
+      "quadrant": "Placebo Nerf",
+      "overreaction_score": -2.2203,
+      "avg_sentiment": -0.3016,
+      "win_rate_delta": -0.0791,
+      "mention_count": 11,
+      "sample_quote": "That's a 2 item combo that isn't doing anything more than reducing him as target priority. He loses damage, cc, whatever else he could have bought in place of those 2 items. You leave him alone, go make mid a 6v5, and nuke boss before he can drop your boss at all.\n\nIn these situations in general, wh"
     },
     {
       "hero_name": "Drifter",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -1.9517,
-      "avg_sentiment": -0.0548,
-      "win_rate_delta": 1.524,
-      "mention_count": 34,
+      "overreaction_score": -1.885,
+      "avg_sentiment": -0.07,
+      "win_rate_delta": 1.2077,
+      "mention_count": 32,
       "sample_quote": "Okay a few things. People are being dicks in the replies. Is haze strong? Yeah absolutely. Is she as strong as she seems to you? I peraonally don't think so. When I first started playing the game I felt the same way. But as you learn the game more and learn how to deal with a fed haze, it gets easie"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Solomon",
+      "hero_name": "Vindicta",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -1.5024,
-      "avg_sentiment": -0.1372,
-      "win_rate_delta": 0.2093,
-      "mention_count": 19,
-      "sample_quote": "*Hi! This is my first time using reddit again in like 10 years or something, I don't even know, but I thought I should post this here as I feel ya'll would get a kick out of it :). Introducing Craig! Below is a description, and you can view the thread link here for a further dive into his specifics."
+      "overreaction_score": -2.2203,
+      "avg_sentiment": -0.3016,
+      "win_rate_delta": -0.0791,
+      "mention_count": 11,
+      "sample_quote": "That's a 2 item combo that isn't doing anything more than reducing him as target priority. He loses damage, cc, whatever else he could have bought in place of those 2 items. You leave him alone, go make mid a 6v5, and nuke boss before he can drop your boss at all.\n\nIn these situations in general, wh"
     },
     "Sleeper Buff": {
-      "hero_name": "Vindicta",
+      "hero_name": "Drifter",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -1.9873,
-      "avg_sentiment": -0.2008,
-      "win_rate_delta": 0.3565,
-      "mention_count": 12,
-      "sample_quote": "I had one game where two people on my team bought it. A mirage and a holliday. Now the holliday was laning with me and we lost miserably. I was playing vindicta. Would get the enemy really low and nearly killed but there was no follow up. They were not even shooting the enemies at all or dealing any"
+      "overreaction_score": -1.885,
+      "avg_sentiment": -0.07,
+      "win_rate_delta": 1.2077,
+      "mention_count": 32,
+      "sample_quote": "Okay a few things. People are being dicks in the replies. Is haze strong? Yeah absolutely. Is she as strong as she seems to you? I peraonally don't think so. When I first started playing the game I felt the same way. But as you learn the game more and learn how to deal with a fed haze, it gets easie"
     },
     "Justified Hype": {
       "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 5.4144,
-      "avg_sentiment": 0.3682,
-      "win_rate_delta": -5.2429,
-      "mention_count": 13,
+      "overreaction_score": 5.9914,
+      "avg_sentiment": 0.3207,
+      "win_rate_delta": -5.845,
+      "mention_count": 12,
       "sample_quote": "I struggle as support characters (Rem, Nurse Harrow) so I decided to try these boys. I'm not sure what exact role they fill but I'm having some success.\n\nI really like learning. My main goal is to be as helpful to the team as possible. I was thinking which of these had the highest ceiling. Kelvin se"
     },
     "Legitimately Gutted": {
       "hero_name": "Deadman Danny",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": -1.5766,
-      "avg_sentiment": -0.356,
-      "win_rate_delta": -1.5108,
+      "overreaction_score": -1.479,
+      "avg_sentiment": -0.3621,
+      "win_rate_delta": -1.4611,
       "mention_count": 17,
       "sample_quote": "100% some grand million-step plan on Max's part. Pieces just don't fit. If THE Fairfax wanted someone dead, they'd be dead. If THE Calico wanted to kill someone, she'd finish them off eventually. If none of the above occurred, Danny and McGinnis are loyal enough to choke the lucky little bastard rig"
     }
