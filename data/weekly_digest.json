@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-06T14:49:52.047693Z",
-  "computed_at": "2026-12-06",
+  "generated_at": "2026-12-07T17:45:54.562183Z",
+  "computed_at": "2026-12-07",
   "top_anomalies": [
     {
       "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 5.9914,
-      "avg_sentiment": 0.3207,
-      "win_rate_delta": -5.845,
-      "mention_count": 12,
-      "sample_quote": "I struggle as support characters (Rem, Nurse Harrow) so I decided to try these boys. I'm not sure what exact role they fill but I'm having some success.\n\nI really like learning. My main goal is to be as helpful to the team as possible. I was thinking which of these had the highest ceiling. Kelvin se"
+      "overreaction_score": 6.6055,
+      "avg_sentiment": 0.2957,
+      "win_rate_delta": -5.9852,
+      "mention_count": 8,
+      "sample_quote": "I just had a match on Kelvin where I finished with 66k souls….. 4 people on my team under 40k souls\n\nEvery single player on the enemy team 40-45k souls.\n\nI’m just tired of taking losses up the ass I had 1 death and every other player on my team had at least 8"
     },
     {
-      "hero_name": "Vindicta",
-      "quadrant": "Placebo Nerf",
-      "overreaction_score": -2.2203,
-      "avg_sentiment": -0.3016,
-      "win_rate_delta": -0.0791,
-      "mention_count": 11,
-      "sample_quote": "That's a 2 item combo that isn't doing anything more than reducing him as target priority. He loses damage, cc, whatever else he could have bought in place of those 2 items. You leave him alone, go make mid a 6v5, and nuke boss before he can drop your boss at all.\n\nIn these situations in general, wh"
-    },
-    {
-      "hero_name": "Drifter",
+      "hero_name": "McGinnis",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -1.885,
-      "avg_sentiment": -0.07,
-      "win_rate_delta": 1.2077,
-      "mention_count": 32,
-      "sample_quote": "Okay a few things. People are being dicks in the replies. Is haze strong? Yeah absolutely. Is she as strong as she seems to you? I peraonally don't think so. When I first started playing the game I felt the same way. But as you learn the game more and learn how to deal with a fed haze, it gets easie"
+      "overreaction_score": -2.8433,
+      "avg_sentiment": -0.1982,
+      "win_rate_delta": 0.9179,
+      "mention_count": 13,
+      "sample_quote": "I love this big dumbass of a character. I love his goat head. I love how I make every single character in the game be forced to play Rock, Paper, Scissors with me and negating their whole game plan. I love weaving the heavy melee and sending them flying. I love how I win every 1v1 with a Victor no m"
+    },
+    {
+      "hero_name": "Calico",
+      "quadrant": "Sleeper Buff",
+      "overreaction_score": -2.1212,
+      "avg_sentiment": -0.081,
+      "win_rate_delta": 1.0031,
+      "mention_count": 6,
+      "sample_quote": "100% some grand million-step plan on Max's part. Pieces just don't fit. If THE Fairfax wanted someone dead, they'd be dead. If THE Calico wanted to kill someone, she'd finish them off eventually. If none of the above occurred, Danny and McGinnis are loyal enough to choke the lucky little bastard rig"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Vindicta",
+      "hero_name": "Yamato",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -2.2203,
-      "avg_sentiment": -0.3016,
-      "win_rate_delta": -0.0791,
-      "mention_count": 11,
-      "sample_quote": "That's a 2 item combo that isn't doing anything more than reducing him as target priority. He loses damage, cc, whatever else he could have bought in place of those 2 items. You leave him alone, go make mid a 6v5, and nuke boss before he can drop your boss at all.\n\nIn these situations in general, wh"
+      "overreaction_score": -1.3797,
+      "avg_sentiment": -0.0831,
+      "win_rate_delta": 0.1464,
+      "mention_count": 6,
+      "sample_quote": "Im fairly new to deadlock, i have over 120 hours now in game, but im not new to mobas, I was a diamond 2 smite player and had about 7000 hours into it\n\nThe order in each category isnt relevant left to right. The key thing I find the most fun is even if I lose the fight, it had to have been because I"
     },
     "Sleeper Buff": {
-      "hero_name": "Drifter",
+      "hero_name": "McGinnis",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -1.885,
-      "avg_sentiment": -0.07,
-      "win_rate_delta": 1.2077,
-      "mention_count": 32,
-      "sample_quote": "Okay a few things. People are being dicks in the replies. Is haze strong? Yeah absolutely. Is she as strong as she seems to you? I peraonally don't think so. When I first started playing the game I felt the same way. But as you learn the game more and learn how to deal with a fed haze, it gets easie"
+      "overreaction_score": -2.8433,
+      "avg_sentiment": -0.1982,
+      "win_rate_delta": 0.9179,
+      "mention_count": 13,
+      "sample_quote": "I love this big dumbass of a character. I love his goat head. I love how I make every single character in the game be forced to play Rock, Paper, Scissors with me and negating their whole game plan. I love weaving the heavy melee and sending them flying. I love how I win every 1v1 with a Victor no m"
     },
     "Justified Hype": {
       "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 5.9914,
-      "avg_sentiment": 0.3207,
-      "win_rate_delta": -5.845,
-      "mention_count": 12,
-      "sample_quote": "I struggle as support characters (Rem, Nurse Harrow) so I decided to try these boys. I'm not sure what exact role they fill but I'm having some success.\n\nI really like learning. My main goal is to be as helpful to the team as possible. I was thinking which of these had the highest ceiling. Kelvin se"
+      "overreaction_score": 6.6055,
+      "avg_sentiment": 0.2957,
+      "win_rate_delta": -5.9852,
+      "mention_count": 8,
+      "sample_quote": "I just had a match on Kelvin where I finished with 66k souls….. 4 people on my team under 40k souls\n\nEvery single player on the enemy team 40-45k souls.\n\nI’m just tired of taking losses up the ass I had 1 death and every other player on my team had at least 8"
     },
     "Legitimately Gutted": {
       "hero_name": "Deadman Danny",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": -1.479,
-      "avg_sentiment": -0.3621,
-      "win_rate_delta": -1.4611,
-      "mention_count": 17,
-      "sample_quote": "100% some grand million-step plan on Max's part. Pieces just don't fit. If THE Fairfax wanted someone dead, they'd be dead. If THE Calico wanted to kill someone, she'd finish them off eventually. If none of the above occurred, Danny and McGinnis are loyal enough to choke the lucky little bastard rig"
+      "overreaction_score": -0.9653,
+      "avg_sentiment": -0.218,
+      "win_rate_delta": -1.3644,
+      "mention_count": 15,
+      "sample_quote": "So, this is something that, while a good idea on paper (ensuring only experienced players play ranked), has been reworked a couple times now and complained about by players quite a bit. I'm not going to go around calling anyone a scrub because they can't win 15 times or anything, though I'm sure tha"
     }
   }
 }
