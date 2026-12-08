@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-07T17:45:54.562183Z",
-  "computed_at": "2026-12-07",
+  "generated_at": "2026-12-08T17:23:04.183516Z",
+  "computed_at": "2026-12-08",
   "top_anomalies": [
     {
       "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 6.6055,
-      "avg_sentiment": 0.2957,
-      "win_rate_delta": -5.9852,
+      "overreaction_score": 7.9901,
+      "avg_sentiment": 0.5003,
+      "win_rate_delta": -4.9011,
       "mention_count": 8,
-      "sample_quote": "I just had a match on Kelvin where I finished with 66k souls….. 4 people on my team under 40k souls\n\nEvery single player on the enemy team 40-45k souls.\n\nI’m just tired of taking losses up the ass I had 1 death and every other player on my team had at least 8"
+      "sample_quote": "Pockets ult does do damage and it triggers spirit burn, but I would say that that’s not the main point. Especially at last tier of ult, you shutdown people’s sustain especially characters like shiv, victor, geist, kelvin and similar. The dmg over time is good and its useful, but the main goal is to "
     },
     {
       "hero_name": "McGinnis",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.8433,
-      "avg_sentiment": -0.1982,
-      "win_rate_delta": 0.9179,
-      "mention_count": 13,
-      "sample_quote": "I love this big dumbass of a character. I love his goat head. I love how I make every single character in the game be forced to play Rock, Paper, Scissors with me and negating their whole game plan. I love weaving the heavy melee and sending them flying. I love how I win every 1v1 with a Victor no m"
+      "overreaction_score": -3.3249,
+      "avg_sentiment": -0.3294,
+      "win_rate_delta": 0.6057,
+      "mention_count": 11,
+      "sample_quote": "Im fairly new to deadlock, i have over 120 hours now in game, but im not new to mobas, I was a diamond 2 smite player and had about 7000 hours into it\n\nThe order in each category isnt relevant left to right. The key thing I find the most fun is even if I lose the fight, it had to have been because I"
     },
     {
-      "hero_name": "Calico",
-      "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.1212,
-      "avg_sentiment": -0.081,
-      "win_rate_delta": 1.0031,
-      "mention_count": 6,
-      "sample_quote": "100% some grand million-step plan on Max's part. Pieces just don't fit. If THE Fairfax wanted someone dead, they'd be dead. If THE Calico wanted to kill someone, she'd finish them off eventually. If none of the above occurred, Danny and McGinnis are loyal enough to choke the lucky little bastard rig"
+      "hero_name": "Grey Talon",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 1.7794,
+      "avg_sentiment": 0.3768,
+      "win_rate_delta": -0.0712,
+      "mention_count": 14,
+      "sample_quote": "I feel like calling this casual racism, while definitionally correct, is wildly missing both the spirit of Grey Talon's words AND the spirit of the concept of racism. \n\nI don't know how established Ixia is now/was before this, just as a preface. But imagine literal tall gray aliens came to earth tom"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Yamato",
+      "hero_name": "Victor",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -1.3797,
-      "avg_sentiment": -0.0831,
-      "win_rate_delta": 0.1464,
-      "mention_count": 6,
-      "sample_quote": "Im fairly new to deadlock, i have over 120 hours now in game, but im not new to mobas, I was a diamond 2 smite player and had about 7000 hours into it\n\nThe order in each category isnt relevant left to right. The key thing I find the most fun is even if I lose the fight, it had to have been because I"
+      "overreaction_score": -1.6173,
+      "avg_sentiment": -0.1814,
+      "win_rate_delta": -0.101,
+      "mention_count": 23,
+      "sample_quote": "That's a 2 item combo that isn't doing anything more than reducing him as target priority. He loses damage, cc, whatever else he could have bought in place of those 2 items. You leave him alone, go make mid a 6v5, and nuke boss before he can drop your boss at all.\n\nIn these situations in general, wh"
     },
     "Sleeper Buff": {
       "hero_name": "McGinnis",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.8433,
-      "avg_sentiment": -0.1982,
-      "win_rate_delta": 0.9179,
-      "mention_count": 13,
-      "sample_quote": "I love this big dumbass of a character. I love his goat head. I love how I make every single character in the game be forced to play Rock, Paper, Scissors with me and negating their whole game plan. I love weaving the heavy melee and sending them flying. I love how I win every 1v1 with a Victor no m"
+      "overreaction_score": -3.3249,
+      "avg_sentiment": -0.3294,
+      "win_rate_delta": 0.6057,
+      "mention_count": 11,
+      "sample_quote": "Im fairly new to deadlock, i have over 120 hours now in game, but im not new to mobas, I was a diamond 2 smite player and had about 7000 hours into it\n\nThe order in each category isnt relevant left to right. The key thing I find the most fun is even if I lose the fight, it had to have been because I"
     },
     "Justified Hype": {
       "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 6.6055,
-      "avg_sentiment": 0.2957,
-      "win_rate_delta": -5.9852,
+      "overreaction_score": 7.9901,
+      "avg_sentiment": 0.5003,
+      "win_rate_delta": -4.9011,
       "mention_count": 8,
-      "sample_quote": "I just had a match on Kelvin where I finished with 66k souls….. 4 people on my team under 40k souls\n\nEvery single player on the enemy team 40-45k souls.\n\nI’m just tired of taking losses up the ass I had 1 death and every other player on my team had at least 8"
+      "sample_quote": "Pockets ult does do damage and it triggers spirit burn, but I would say that that’s not the main point. Especially at last tier of ult, you shutdown people’s sustain especially characters like shiv, victor, geist, kelvin and similar. The dmg over time is good and its useful, but the main goal is to "
     },
     "Legitimately Gutted": {
-      "hero_name": "Deadman Danny",
+      "hero_name": "Warden",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": -0.9653,
-      "avg_sentiment": -0.218,
-      "win_rate_delta": -1.3644,
-      "mention_count": 15,
-      "sample_quote": "So, this is something that, while a good idea on paper (ensuring only experienced players play ranked), has been reworked a couple times now and complained about by players quite a bit. I'm not going to go around calling anyone a scrub because they can't win 15 times or anything, though I'm sure tha"
+      "overreaction_score": -1.153,
+      "avg_sentiment": -0.2225,
+      "win_rate_delta": -0.7363,
+      "mention_count": 14,
+      "sample_quote": "Im fairly new to deadlock, i have over 120 hours now in game, but im not new to mobas, I was a diamond 2 smite player and had about 7000 hours into it\n\nThe order in each category isnt relevant left to right. The key thing I find the most fun is even if I lose the fight, it had to have been because I"
     }
   }
 }
