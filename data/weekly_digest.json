@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-12-09T19:35:43.536293Z",
-  "computed_at": "2026-12-09",
+  "generated_at": "2026-12-10T21:37:00.946046Z",
+  "computed_at": "2026-12-10",
   "top_anomalies": [
     {
       "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 7.0396,
-      "avg_sentiment": 0.318,
-      "win_rate_delta": -3.8883,
-      "mention_count": 7,
+      "overreaction_score": 5.8009,
+      "avg_sentiment": 0.2676,
+      "win_rate_delta": -2.7202,
+      "mention_count": 5,
       "sample_quote": "Pockets ult does do damage and it triggers spirit burn, but I would say that that’s not the main point. Especially at last tier of ult, you shutdown people’s sustain especially characters like shiv, victor, geist, kelvin and similar. The dmg over time is good and its useful, but the main goal is to "
-    },
-    {
-      "hero_name": "Holliday",
-      "quadrant": "Justified Hype",
-      "overreaction_score": 2.6948,
-      "avg_sentiment": 0.3762,
-      "win_rate_delta": -0.532,
-      "mention_count": 6,
-      "sample_quote": "Hello, im 22 hours into my journey on this addicting game and i have struggles on figuring out what part sucks the most about my gameplay. Usually most games i would look on youtube for guides but theres too much to learn about the game and i feel the best way to learn is to have someone coach you a"
     },
     {
       "hero_name": "Baba",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.5084,
-      "avg_sentiment": -0.0589,
-      "win_rate_delta": 1.1234,
-      "mention_count": 12,
+      "overreaction_score": -4.1496,
+      "avg_sentiment": -0.0347,
+      "win_rate_delta": 1.9902,
+      "mention_count": 10,
       "sample_quote": ">mostly pro north ixia most likely\n\nThat would mean him contradicting his hatred of fairfax\n\nBecause both [Apollo](https://cdn.deadlock.wiki/Fencer_kill_synth_02.mp3) and[ his father](https://cdn.deadlock.wiki/Fencer_kill_forge_01.mp3) greatly respect fairfax and his work despite it being known they"
+    },
+    {
+      "hero_name": "Sinclair",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 2.9771,
+      "avg_sentiment": 0.5567,
+      "win_rate_delta": 0.1517,
+      "mention_count": 6,
+      "sample_quote": "Spider man is not as complex as spiderman mains want you to think. He is pretty simple and combo is near unmissable, just has a very different play style\n\nThat said, I liked playing him when I played that game ages ago, and really enjoy Sinclair and the Lash\n\nDanny also has a truly unique playstyle."
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Mo & Krill",
+      "hero_name": "Pocket",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -2.436,
-      "avg_sentiment": -0.2782,
-      "win_rate_delta": 0.0448,
-      "mention_count": 3,
-      "sample_quote": "Sometimes I want to cube a teammate but I'm worried about interrupting their ult. Do we know if they can still do damage while the ult is happening?\n\nI'm thinking of characters like Haze, Dynamo, Seven, Warden, Internus, Gray Talon, Rem, MnK, McGinnis, etc."
+      "overreaction_score": -1.8811,
+      "avg_sentiment": -0.1847,
+      "win_rate_delta": 0.0197,
+      "mention_count": 14,
+      "sample_quote": "Just had a match against a pocket and the early laning phase felt WAAYY harder than normal, I was asking myself if i was just doing bad or something but after my lane partner tracked him and saw his last few matches it was pretty obvious that he cheats. After that he just kept going killing everybod"
     },
     "Sleeper Buff": {
       "hero_name": "Baba",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.5084,
-      "avg_sentiment": -0.0589,
-      "win_rate_delta": 1.1234,
-      "mention_count": 12,
+      "overreaction_score": -4.1496,
+      "avg_sentiment": -0.0347,
+      "win_rate_delta": 1.9902,
+      "mention_count": 10,
       "sample_quote": ">mostly pro north ixia most likely\n\nThat would mean him contradicting his hatred of fairfax\n\nBecause both [Apollo](https://cdn.deadlock.wiki/Fencer_kill_synth_02.mp3) and[ his father](https://cdn.deadlock.wiki/Fencer_kill_forge_01.mp3) greatly respect fairfax and his work despite it being known they"
     },
     "Justified Hype": {
       "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 7.0396,
-      "avg_sentiment": 0.318,
-      "win_rate_delta": -3.8883,
-      "mention_count": 7,
+      "overreaction_score": 5.8009,
+      "avg_sentiment": 0.2676,
+      "win_rate_delta": -2.7202,
+      "mention_count": 5,
       "sample_quote": "Pockets ult does do damage and it triggers spirit burn, but I would say that that’s not the main point. Especially at last tier of ult, you shutdown people’s sustain especially characters like shiv, victor, geist, kelvin and similar. The dmg over time is good and its useful, but the main goal is to "
     },
     "Legitimately Gutted": {
-      "hero_name": "Deadman Danny",
+      "hero_name": "Warden",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 0.8664,
-      "avg_sentiment": 0.0097,
-      "win_rate_delta": -0.9506,
-      "mention_count": 22,
+      "overreaction_score": 1.4129,
+      "avg_sentiment": 0.0076,
+      "win_rate_delta": -1.1618,
+      "mention_count": 11,
       "sample_quote": "Im fairly new to deadlock, i have over 120 hours now in game, but im not new to mobas, I was a diamond 2 smite player and had about 7000 hours into it\n\nThe order in each category isnt relevant left to right. The key thing I find the most fun is even if I lose the fight, it had to have been because I"
     }
   }
