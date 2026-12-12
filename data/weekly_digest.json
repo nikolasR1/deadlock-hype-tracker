@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-11T22:41:24.934007Z",
-  "computed_at": "2026-12-11",
+  "generated_at": "2026-12-12T21:17:14.652299Z",
+  "computed_at": "2026-12-12",
   "top_anomalies": [
     {
       "hero_name": "Kelvin",
-      "quadrant": "Justified Hype",
-      "overreaction_score": 4.477,
-      "avg_sentiment": 0.1619,
-      "win_rate_delta": -1.9559,
-      "mention_count": 5,
-      "sample_quote": "So, we don't have anyone who truly shifts between a high mobility state and a locked-in brawl who'd I'd really call a frontliner, although Kelvin \\*can\\* act like that. He's a slow character with good to great damage, with key abilities including a timed 3D mobility burst that buffs his other abilit"
+      "quadrant": "Legitimately Gutted",
+      "overreaction_score": 2.8925,
+      "avg_sentiment": 0.0742,
+      "win_rate_delta": -1.0772,
+      "mention_count": 6,
+      "sample_quote": "TLDR at the bottom\n\nA few days ago my keyboard decided it was time to break (the movement keys of all things) and sadly, as a college student I simply dont have the opportunity to get a new one or get it fixed (I play on a gaming laptop so a new one is out of the question)\n\nI have the typing issues "
     },
     {
-      "hero_name": "Baba",
-      "quadrant": "Sleeper Buff",
-      "overreaction_score": -3.176,
-      "avg_sentiment": 0.032,
-      "win_rate_delta": 1.0857,
+      "hero_name": "The Doorman",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 2.7469,
+      "avg_sentiment": 0.3621,
+      "win_rate_delta": -0.4763,
+      "mention_count": 14,
+      "sample_quote": "As a new player myself (Less than 100 matches), Deadlock is super overwhelming at times, and the learning curve feels brutal, but I'm having tons of fun (Though recently I've encountered quite a few quitters), and every match is a new learning experience, even if sometimes I have to kinda force myse"
+    },
+    {
+      "hero_name": "Nurse Harrow",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 2.6729,
+      "avg_sentiment": 0.6578,
+      "win_rate_delta": 0.1152,
       "mention_count": 8,
-      "sample_quote": ">mostly pro north ixia most likely\n\nThat would mean him contradicting his hatred of fairfax\n\nBecause both [Apollo](https://cdn.deadlock.wiki/Fencer_kill_synth_02.mp3) and[ his father](https://cdn.deadlock.wiki/Fencer_kill_forge_01.mp3) greatly respect fairfax and his work despite it being known they"
-    },
-    {
-      "hero_name": "Deadman Danny",
-      "quadrant": "Justified Hype",
-      "overreaction_score": 2.6598,
-      "avg_sentiment": 0.3065,
-      "win_rate_delta": -0.6615,
-      "mention_count": 27,
-      "sample_quote": "Im fairly new to deadlock, i have over 120 hours now in game, but im not new to mobas, I was a diamond 2 smite player and had about 7000 hours into it\n\nThe order in each category isnt relevant left to right. The key thing I find the most fun is even if I lose the fight, it had to have been because I"
+      "sample_quote": "TLDR at the bottom\n\nA few days ago my keyboard decided it was time to break (the movement keys of all things) and sadly, as a college student I simply dont have the opportunity to get a new one or get it fixed (I play on a gaming laptop so a new one is out of the question)\n\nI have the typing issues "
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Haze",
+      "hero_name": "Violet",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -1.6862,
-      "avg_sentiment": -0.0877,
-      "win_rate_delta": 0.0207,
-      "mention_count": 37,
-      "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
+      "overreaction_score": -1.4459,
+      "avg_sentiment": -0.1226,
+      "win_rate_delta": 0.0304,
+      "mention_count": 9,
+      "sample_quote": "i gotta tell yall about this rat king game i just had😭 and how it seems like the entire lobby just ABANDONED common sense for seemingly no reason.\n\nhere’s the set up  \nmy team: venator, billy, spirit talon, paige, vindicta, and me—rat king.  \nenemy team: drifter, violet, GUN CALICO, hybrid bebop, wa"
     },
     "Sleeper Buff": {
-      "hero_name": "Baba",
+      "hero_name": "Dynamo",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -3.176,
-      "avg_sentiment": 0.032,
-      "win_rate_delta": 1.0857,
-      "mention_count": 8,
-      "sample_quote": ">mostly pro north ixia most likely\n\nThat would mean him contradicting his hatred of fairfax\n\nBecause both [Apollo](https://cdn.deadlock.wiki/Fencer_kill_synth_02.mp3) and[ his father](https://cdn.deadlock.wiki/Fencer_kill_forge_01.mp3) greatly respect fairfax and his work despite it being known they"
+      "overreaction_score": -1.7316,
+      "avg_sentiment": -0.0102,
+      "win_rate_delta": 0.3433,
+      "mention_count": 18,
+      "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
     },
     "Justified Hype": {
-      "hero_name": "Kelvin",
+      "hero_name": "The Doorman",
       "quadrant": "Justified Hype",
-      "overreaction_score": 4.477,
-      "avg_sentiment": 0.1619,
-      "win_rate_delta": -1.9559,
-      "mention_count": 5,
-      "sample_quote": "So, we don't have anyone who truly shifts between a high mobility state and a locked-in brawl who'd I'd really call a frontliner, although Kelvin \\*can\\* act like that. He's a slow character with good to great damage, with key abilities including a timed 3D mobility burst that buffs his other abilit"
+      "overreaction_score": 2.7469,
+      "avg_sentiment": 0.3621,
+      "win_rate_delta": -0.4763,
+      "mention_count": 14,
+      "sample_quote": "As a new player myself (Less than 100 matches), Deadlock is super overwhelming at times, and the learning curve feels brutal, but I'm having tons of fun (Though recently I've encountered quite a few quitters), and every match is a new learning experience, even if sometimes I have to kinda force myse"
     },
     "Legitimately Gutted": {
-      "hero_name": "Warden",
+      "hero_name": "Kelvin",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 1.4619,
-      "avg_sentiment": -0.0157,
-      "win_rate_delta": -1.1701,
-      "mention_count": 15,
-      "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
+      "overreaction_score": 2.8925,
+      "avg_sentiment": 0.0742,
+      "win_rate_delta": -1.0772,
+      "mention_count": 6,
+      "sample_quote": "TLDR at the bottom\n\nA few days ago my keyboard decided it was time to break (the movement keys of all things) and sadly, as a college student I simply dont have the opportunity to get a new one or get it fixed (I play on a gaming laptop so a new one is out of the question)\n\nI have the typing issues "
     }
   }
 }
