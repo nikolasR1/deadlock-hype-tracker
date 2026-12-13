@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-12T21:17:14.652299Z",
-  "computed_at": "2026-12-12",
+  "generated_at": "2026-12-13T20:35:16.455218Z",
+  "computed_at": "2026-12-13",
   "top_anomalies": [
-    {
-      "hero_name": "Kelvin",
-      "quadrant": "Legitimately Gutted",
-      "overreaction_score": 2.8925,
-      "avg_sentiment": 0.0742,
-      "win_rate_delta": -1.0772,
-      "mention_count": 6,
-      "sample_quote": "TLDR at the bottom\n\nA few days ago my keyboard decided it was time to break (the movement keys of all things) and sadly, as a college student I simply dont have the opportunity to get a new one or get it fixed (I play on a gaming laptop so a new one is out of the question)\n\nI have the typing issues "
-    },
     {
       "hero_name": "The Doorman",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.7469,
-      "avg_sentiment": 0.3621,
-      "win_rate_delta": -0.4763,
-      "mention_count": 14,
-      "sample_quote": "As a new player myself (Less than 100 matches), Deadlock is super overwhelming at times, and the learning curve feels brutal, but I'm having tons of fun (Though recently I've encountered quite a few quitters), and every match is a new learning experience, even if sometimes I have to kinda force myse"
+      "overreaction_score": 3.9113,
+      "avg_sentiment": 0.3158,
+      "win_rate_delta": -0.7232,
+      "mention_count": 19,
+      "sample_quote": "Title. I was a dead-set Ranked (Oracle/Phantom) player, and didn't have any interest in Brawl. But then City Never Sleeps happened.  \n\nPicked up playing Brawl to try out new heroes easier, and to play with my lower ELO friends so everyone could have fun. Once the update cooled down, I went back to S"
     },
     {
-      "hero_name": "Nurse Harrow",
+      "hero_name": "Dynamo",
+      "quadrant": "Sleeper Buff",
+      "overreaction_score": -2.5138,
+      "avg_sentiment": -0.0562,
+      "win_rate_delta": 0.4156,
+      "mention_count": 15,
+      "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
+    },
+    {
+      "hero_name": "Infernus",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.6729,
-      "avg_sentiment": 0.6578,
-      "win_rate_delta": 0.1152,
-      "mention_count": 8,
-      "sample_quote": "TLDR at the bottom\n\nA few days ago my keyboard decided it was time to break (the movement keys of all things) and sadly, as a college student I simply dont have the opportunity to get a new one or get it fixed (I play on a gaming laptop so a new one is out of the question)\n\nI have the typing issues "
+      "overreaction_score": 1.9226,
+      "avg_sentiment": 0.39,
+      "win_rate_delta": -0.0227,
+      "mention_count": 11,
+      "sample_quote": "Idk vendetta but ik genji and cassidy are aim dependent and squishy. I would say:\n\nHaze: she has fast sprint via invis + her main dmg is just hold m1 hit ur shots.\n\nInfernus m1 build: very good long burn that people in the newer playerbase have a hard time dealing with. Only barrier to entry is that"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Violet",
+      "hero_name": "Haze",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -1.4459,
-      "avg_sentiment": -0.1226,
-      "win_rate_delta": 0.0304,
-      "mention_count": 9,
-      "sample_quote": "i gotta tell yall about this rat king game i just had😭 and how it seems like the entire lobby just ABANDONED common sense for seemingly no reason.\n\nhere’s the set up  \nmy team: venator, billy, spirit talon, paige, vindicta, and me—rat king.  \nenemy team: drifter, violet, GUN CALICO, hybrid bebop, wa"
+      "overreaction_score": -1.1367,
+      "avg_sentiment": -0.0416,
+      "win_rate_delta": 0.0518,
+      "mention_count": 42,
+      "sample_quote": "TLDR at the bottom\n\nA few days ago my keyboard decided it was time to break (the movement keys of all things) and sadly, as a college student I simply dont have the opportunity to get a new one or get it fixed (I play on a gaming laptop so a new one is out of the question)\n\nI have the typing issues "
     },
     "Sleeper Buff": {
       "hero_name": "Dynamo",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -1.7316,
-      "avg_sentiment": -0.0102,
-      "win_rate_delta": 0.3433,
-      "mention_count": 18,
+      "overreaction_score": -2.5138,
+      "avg_sentiment": -0.0562,
+      "win_rate_delta": 0.4156,
+      "mention_count": 15,
       "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
     },
     "Justified Hype": {
       "hero_name": "The Doorman",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.7469,
-      "avg_sentiment": 0.3621,
-      "win_rate_delta": -0.4763,
-      "mention_count": 14,
-      "sample_quote": "As a new player myself (Less than 100 matches), Deadlock is super overwhelming at times, and the learning curve feels brutal, but I'm having tons of fun (Though recently I've encountered quite a few quitters), and every match is a new learning experience, even if sometimes I have to kinda force myse"
+      "overreaction_score": 3.9113,
+      "avg_sentiment": 0.3158,
+      "win_rate_delta": -0.7232,
+      "mention_count": 19,
+      "sample_quote": "Title. I was a dead-set Ranked (Oracle/Phantom) player, and didn't have any interest in Brawl. But then City Never Sleeps happened.  \n\nPicked up playing Brawl to try out new heroes easier, and to play with my lower ELO friends so everyone could have fun. Once the update cooled down, I went back to S"
     },
     "Legitimately Gutted": {
-      "hero_name": "Kelvin",
+      "hero_name": "Grey Talon",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 2.8925,
-      "avg_sentiment": 0.0742,
-      "win_rate_delta": -1.0772,
-      "mention_count": 6,
-      "sample_quote": "TLDR at the bottom\n\nA few days ago my keyboard decided it was time to break (the movement keys of all things) and sadly, as a college student I simply dont have the opportunity to get a new one or get it fixed (I play on a gaming laptop so a new one is out of the question)\n\nI have the typing issues "
+      "overreaction_score": -1.3768,
+      "avg_sentiment": -0.268,
+      "win_rate_delta": -0.2965,
+      "mention_count": 8,
+      "sample_quote": "i gotta tell yall about this rat king game i just had😭 and how it seems like the entire lobby just ABANDONED common sense for seemingly no reason.\n\nhere’s the set up  \nmy team: venator, billy, spirit talon, paige, vindicta, and me—rat king.  \nenemy team: drifter, violet, GUN CALICO, hybrid bebop, wa"
     }
   }
 }
