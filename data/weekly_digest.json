@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-12-16T01:44:52.853055Z",
+  "generated_at": "2026-12-16T16:27:42.196064Z",
   "computed_at": "2026-12-16",
   "top_anomalies": [
     {
-      "hero_name": "The Doorman",
-      "quadrant": "Justified Hype",
-      "overreaction_score": 3.5392,
-      "avg_sentiment": 0.3907,
-      "win_rate_delta": -0.6174,
-      "mention_count": 22,
-      "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
-    },
-    {
       "hero_name": "Venator",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.0889,
-      "avg_sentiment": 0.4037,
-      "win_rate_delta": -0.4623,
-      "mention_count": 11,
+      "overreaction_score": 3.3084,
+      "avg_sentiment": 0.4564,
+      "win_rate_delta": -0.3996,
+      "mention_count": 20,
       "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
     },
     {
-      "hero_name": "Dynamo",
-      "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.8846,
-      "avg_sentiment": -0.0965,
-      "win_rate_delta": 0.3433,
-      "mention_count": 20,
+      "hero_name": "The Doorman",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 3.2321,
+      "avg_sentiment": 0.3768,
+      "win_rate_delta": -0.5356,
+      "mention_count": 26,
+      "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
+    },
+    {
+      "hero_name": "Warden",
+      "quadrant": "Legitimately Gutted",
+      "overreaction_score": 2.6405,
+      "avg_sentiment": 0.1553,
+      "win_rate_delta": -0.8035,
+      "mention_count": 23,
       "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Infernus",
+      "hero_name": "Shiv",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -1.8801,
-      "avg_sentiment": -0.1273,
-      "win_rate_delta": -0.0058,
-      "mention_count": 29,
-      "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
+      "overreaction_score": -1.5235,
+      "avg_sentiment": -0.043,
+      "win_rate_delta": 0.0178,
+      "mention_count": 37,
+      "sample_quote": "So, we don't have anyone who truly shifts between a high mobility state and a locked-in brawl who'd I'd really call a frontliner, although Kelvin \\*can\\* act like that. He's a slow character with good to great damage, with key abilities including a timed 3D mobility burst that buffs his other abilit"
     },
     "Sleeper Buff": {
       "hero_name": "Dynamo",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.8846,
-      "avg_sentiment": -0.0965,
-      "win_rate_delta": 0.3433,
-      "mention_count": 20,
+      "overreaction_score": -2.3856,
+      "avg_sentiment": -0.0142,
+      "win_rate_delta": 0.3267,
+      "mention_count": 28,
       "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
     },
     "Justified Hype": {
-      "hero_name": "The Doorman",
+      "hero_name": "Venator",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.5392,
-      "avg_sentiment": 0.3907,
-      "win_rate_delta": -0.6174,
-      "mention_count": 22,
+      "overreaction_score": 3.3084,
+      "avg_sentiment": 0.4564,
+      "win_rate_delta": -0.3996,
+      "mention_count": 20,
       "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
     },
     "Legitimately Gutted": {
       "hero_name": "Warden",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 2.3183,
-      "avg_sentiment": 0.1095,
-      "win_rate_delta": -0.7855,
-      "mention_count": 20,
+      "overreaction_score": 2.6405,
+      "avg_sentiment": 0.1553,
+      "win_rate_delta": -0.8035,
+      "mention_count": 23,
       "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
     }
   }
