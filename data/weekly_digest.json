@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-14T23:49:11.076350Z",
-  "computed_at": "2026-12-14",
+  "generated_at": "2026-12-16T01:44:52.853055Z",
+  "computed_at": "2026-12-16",
   "top_anomalies": [
-    {
-      "hero_name": "Venator",
-      "quadrant": "Justified Hype",
-      "overreaction_score": 4.5842,
-      "avg_sentiment": 0.5923,
-      "win_rate_delta": -0.4852,
-      "mention_count": 9,
-      "sample_quote": "TLDR at the bottom\n\nA few days ago my keyboard decided it was time to break (the movement keys of all things) and sadly, as a college student I simply dont have the opportunity to get a new one or get it fixed (I play on a gaming laptop so a new one is out of the question)\n\nI have the typing issues "
-    },
     {
       "hero_name": "The Doorman",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.7795,
-      "avg_sentiment": 0.4222,
-      "win_rate_delta": -0.6065,
-      "mention_count": 21,
+      "overreaction_score": 3.5392,
+      "avg_sentiment": 0.3907,
+      "win_rate_delta": -0.6174,
+      "mention_count": 22,
+      "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
+    },
+    {
+      "hero_name": "Venator",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 3.0889,
+      "avg_sentiment": 0.4037,
+      "win_rate_delta": -0.4623,
+      "mention_count": 11,
       "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
     },
     {
       "hero_name": "Dynamo",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.833,
-      "avg_sentiment": -0.0503,
-      "win_rate_delta": 0.3881,
-      "mention_count": 16,
+      "overreaction_score": -2.8846,
+      "avg_sentiment": -0.0965,
+      "win_rate_delta": 0.3433,
+      "mention_count": 20,
       "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Haze",
+      "hero_name": "Infernus",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -1.1547,
-      "avg_sentiment": 0.0177,
-      "win_rate_delta": 0.0238,
-      "mention_count": 39,
-      "sample_quote": "TLDR at the bottom\n\nA few days ago my keyboard decided it was time to break (the movement keys of all things) and sadly, as a college student I simply dont have the opportunity to get a new one or get it fixed (I play on a gaming laptop so a new one is out of the question)\n\nI have the typing issues "
+      "overreaction_score": -1.8801,
+      "avg_sentiment": -0.1273,
+      "win_rate_delta": -0.0058,
+      "mention_count": 29,
+      "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
     },
     "Sleeper Buff": {
       "hero_name": "Dynamo",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.833,
-      "avg_sentiment": -0.0503,
-      "win_rate_delta": 0.3881,
-      "mention_count": 16,
+      "overreaction_score": -2.8846,
+      "avg_sentiment": -0.0965,
+      "win_rate_delta": 0.3433,
+      "mention_count": 20,
       "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
     },
     "Justified Hype": {
-      "hero_name": "Venator",
+      "hero_name": "The Doorman",
       "quadrant": "Justified Hype",
-      "overreaction_score": 4.5842,
-      "avg_sentiment": 0.5923,
-      "win_rate_delta": -0.4852,
-      "mention_count": 9,
-      "sample_quote": "TLDR at the bottom\n\nA few days ago my keyboard decided it was time to break (the movement keys of all things) and sadly, as a college student I simply dont have the opportunity to get a new one or get it fixed (I play on a gaming laptop so a new one is out of the question)\n\nI have the typing issues "
+      "overreaction_score": 3.5392,
+      "avg_sentiment": 0.3907,
+      "win_rate_delta": -0.6174,
+      "mention_count": 22,
+      "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
     },
     "Legitimately Gutted": {
       "hero_name": "Warden",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 2.4577,
-      "avg_sentiment": 0.0617,
-      "win_rate_delta": -0.9805,
-      "mention_count": 25,
-      "sample_quote": "TLDR at the bottom\n\nA few days ago my keyboard decided it was time to break (the movement keys of all things) and sadly, as a college student I simply dont have the opportunity to get a new one or get it fixed (I play on a gaming laptop so a new one is out of the question)\n\nI have the typing issues "
+      "overreaction_score": 2.3183,
+      "avg_sentiment": 0.1095,
+      "win_rate_delta": -0.7855,
+      "mention_count": 20,
+      "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
     }
   }
 }
