@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-16T16:27:42.196064Z",
-  "computed_at": "2026-12-16",
+  "generated_at": "2026-12-17T12:03:45.493092Z",
+  "computed_at": "2026-12-17",
   "top_anomalies": [
     {
       "hero_name": "Venator",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.3084,
-      "avg_sentiment": 0.4564,
-      "win_rate_delta": -0.3996,
-      "mention_count": 20,
+      "overreaction_score": 3.8634,
+      "avg_sentiment": 0.4757,
+      "win_rate_delta": -0.406,
+      "mention_count": 21,
       "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
     },
     {
-      "hero_name": "The Doorman",
-      "quadrant": "Justified Hype",
-      "overreaction_score": 3.2321,
-      "avg_sentiment": 0.3768,
-      "win_rate_delta": -0.5356,
-      "mention_count": 26,
-      "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
+      "hero_name": "Lady Geist",
+      "quadrant": "Sleeper Buff",
+      "overreaction_score": -3.2356,
+      "avg_sentiment": -0.1479,
+      "win_rate_delta": 0.3702,
+      "mention_count": 15,
+      "sample_quote": "Long range typically hitscan (or at least fast enough projectile to work consistently at long range) that can deal very good burst damage without requiring you to directly engage with the enemy. Their usual preferred spot in a fight is behind even typical \"back liners\" such as supports and glass can"
     },
     {
-      "hero_name": "Warden",
-      "quadrant": "Legitimately Gutted",
-      "overreaction_score": 2.6405,
-      "avg_sentiment": 0.1553,
-      "win_rate_delta": -0.8035,
+      "hero_name": "Dynamo",
+      "quadrant": "Sleeper Buff",
+      "overreaction_score": -2.8353,
+      "avg_sentiment": -0.1031,
+      "win_rate_delta": 0.3465,
       "mention_count": 23,
-      "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
+      "sample_quote": "A friend of mine got me into it. He recommended Warden and Venator as beginner friendly characters but they didn’t click with me fully. I liked Venator but Warden was okay. So I told him what I was looking for when he recommended me Victor. I still play him to this day quite alot with Dynamo.\n\nThan "
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
       "hero_name": "Shiv",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -1.5235,
-      "avg_sentiment": -0.043,
-      "win_rate_delta": 0.0178,
-      "mention_count": 37,
-      "sample_quote": "So, we don't have anyone who truly shifts between a high mobility state and a locked-in brawl who'd I'd really call a frontliner, although Kelvin \\*can\\* act like that. He's a slow character with good to great damage, with key abilities including a timed 3D mobility burst that buffs his other abilit"
+      "overreaction_score": -1.2644,
+      "avg_sentiment": -0.0378,
+      "win_rate_delta": 0.0241,
+      "mention_count": 41,
+      "sample_quote": "Long range typically hitscan (or at least fast enough projectile to work consistently at long range) that can deal very good burst damage without requiring you to directly engage with the enemy. Their usual preferred spot in a fight is behind even typical \"back liners\" such as supports and glass can"
     },
     "Sleeper Buff": {
-      "hero_name": "Dynamo",
+      "hero_name": "Lady Geist",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.3856,
-      "avg_sentiment": -0.0142,
-      "win_rate_delta": 0.3267,
-      "mention_count": 28,
-      "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
+      "overreaction_score": -3.2356,
+      "avg_sentiment": -0.1479,
+      "win_rate_delta": 0.3702,
+      "mention_count": 15,
+      "sample_quote": "Long range typically hitscan (or at least fast enough projectile to work consistently at long range) that can deal very good burst damage without requiring you to directly engage with the enemy. Their usual preferred spot in a fight is behind even typical \"back liners\" such as supports and glass can"
     },
     "Justified Hype": {
       "hero_name": "Venator",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.3084,
-      "avg_sentiment": 0.4564,
-      "win_rate_delta": -0.3996,
-      "mention_count": 20,
+      "overreaction_score": 3.8634,
+      "avg_sentiment": 0.4757,
+      "win_rate_delta": -0.406,
+      "mention_count": 21,
       "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
     },
     "Legitimately Gutted": {
-      "hero_name": "Warden",
+      "hero_name": "Mirage",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 2.6405,
-      "avg_sentiment": 0.1553,
-      "win_rate_delta": -0.8035,
-      "mention_count": 23,
-      "sample_quote": "I was an Angela player back when I played rivals (left few months ago). I main bebop in deadlock. He appeals to players who like heavy displacement/cc heroes, bebop is the hook hero basically blitzcrank from lol. Bebop is also more tanky than average but not nearly as tanky as the full on tank heroe"
+      "overreaction_score": 0.9952,
+      "avg_sentiment": -0.0114,
+      "win_rate_delta": -0.5799,
+      "mention_count": 11,
+      "sample_quote": "There is a video average [https://www.youtube.com/watch?v=wQCYfKbIkW4](https://www.youtube.com/watch?v=wQCYfKbIkW4) talks about climbing. He pretty much says don't play bad heroes if you're looking to climb.\n\nftFades who has 1k venator games said he had to drop the hero because he couldn't climb to "
     }
   }
 }
