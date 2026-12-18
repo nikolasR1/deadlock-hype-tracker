@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-17T12:03:45.493092Z",
-  "computed_at": "2026-12-17",
+  "generated_at": "2026-12-18T11:43:51.920489Z",
+  "computed_at": "2026-12-18",
   "top_anomalies": [
     {
-      "hero_name": "Venator",
+      "hero_name": "Warden",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.8634,
-      "avg_sentiment": 0.4757,
-      "win_rate_delta": -0.406,
-      "mention_count": 21,
-      "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
-    },
-    {
-      "hero_name": "Lady Geist",
-      "quadrant": "Sleeper Buff",
-      "overreaction_score": -3.2356,
-      "avg_sentiment": -0.1479,
-      "win_rate_delta": 0.3702,
-      "mention_count": 15,
-      "sample_quote": "Long range typically hitscan (or at least fast enough projectile to work consistently at long range) that can deal very good burst damage without requiring you to directly engage with the enemy. Their usual preferred spot in a fight is behind even typical \"back liners\" such as supports and glass can"
+      "overreaction_score": 3.3802,
+      "avg_sentiment": 0.2933,
+      "win_rate_delta": -0.596,
+      "mention_count": 22,
+      "sample_quote": "A friend of mine got me into it. He recommended Warden and Venator as beginner friendly characters but they didn’t click with me fully. I liked Venator but Warden was okay. So I told him what I was looking for when he recommended me Victor. I still play him to this day quite alot with Dynamo.\n\nThan "
     },
     {
       "hero_name": "Dynamo",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.8353,
-      "avg_sentiment": -0.1031,
-      "win_rate_delta": 0.3465,
+      "overreaction_score": -2.9846,
+      "avg_sentiment": -0.1704,
+      "win_rate_delta": 0.2884,
+      "mention_count": 36,
+      "sample_quote": "Sometimes you have to make igl calls to win the game tbh, like you don’t have to be a dick to anyone but I’ve found in a lot of matches i just have to suggest midboss, rift or a push at the correct times and people will usually show up if you just respectfully remind them a couple of times. Even idi"
+    },
+    {
+      "hero_name": "Venator",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 2.9555,
+      "avg_sentiment": 0.34,
+      "win_rate_delta": -0.3627,
       "mention_count": 23,
-      "sample_quote": "A friend of mine got me into it. He recommended Warden and Venator as beginner friendly characters but they didn’t click with me fully. I liked Venator but Warden was okay. So I told him what I was looking for when he recommended me Victor. I still play him to this day quite alot with Dynamo.\n\nThan "
+      "sample_quote": "This might be too edgy of a post so feel free to say otherwise.\n\nI don't know why but I had this really weird idea of adding a telepath to the game and I thought about it and realized the troubadour would be a great fit because he reminds me of a very similar character from Baldurs Gate 3, the Dark "
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Shiv",
+      "hero_name": "Calico",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -1.2644,
-      "avg_sentiment": -0.0378,
-      "win_rate_delta": 0.0241,
-      "mention_count": 41,
-      "sample_quote": "Long range typically hitscan (or at least fast enough projectile to work consistently at long range) that can deal very good burst damage without requiring you to directly engage with the enemy. Their usual preferred spot in a fight is behind even typical \"back liners\" such as supports and glass can"
+      "overreaction_score": -1.0662,
+      "avg_sentiment": -0.0458,
+      "win_rate_delta": -0.0121,
+      "mention_count": 19,
+      "sample_quote": "This might be too edgy of a post so feel free to say otherwise.\n\nI don't know why but I had this really weird idea of adding a telepath to the game and I thought about it and realized the troubadour would be a great fit because he reminds me of a very similar character from Baldurs Gate 3, the Dark "
     },
     "Sleeper Buff": {
-      "hero_name": "Lady Geist",
+      "hero_name": "Dynamo",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -3.2356,
-      "avg_sentiment": -0.1479,
-      "win_rate_delta": 0.3702,
-      "mention_count": 15,
-      "sample_quote": "Long range typically hitscan (or at least fast enough projectile to work consistently at long range) that can deal very good burst damage without requiring you to directly engage with the enemy. Their usual preferred spot in a fight is behind even typical \"back liners\" such as supports and glass can"
+      "overreaction_score": -2.9846,
+      "avg_sentiment": -0.1704,
+      "win_rate_delta": 0.2884,
+      "mention_count": 36,
+      "sample_quote": "Sometimes you have to make igl calls to win the game tbh, like you don’t have to be a dick to anyone but I’ve found in a lot of matches i just have to suggest midboss, rift or a push at the correct times and people will usually show up if you just respectfully remind them a couple of times. Even idi"
     },
     "Justified Hype": {
-      "hero_name": "Venator",
+      "hero_name": "Warden",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.8634,
-      "avg_sentiment": 0.4757,
-      "win_rate_delta": -0.406,
-      "mention_count": 21,
-      "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
+      "overreaction_score": 3.3802,
+      "avg_sentiment": 0.2933,
+      "win_rate_delta": -0.596,
+      "mention_count": 22,
+      "sample_quote": "A friend of mine got me into it. He recommended Warden and Venator as beginner friendly characters but they didn’t click with me fully. I liked Venator but Warden was okay. So I told him what I was looking for when he recommended me Victor. I still play him to this day quite alot with Dynamo.\n\nThan "
     },
     "Legitimately Gutted": {
-      "hero_name": "Mirage",
+      "hero_name": "The Doorman",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 0.9952,
-      "avg_sentiment": -0.0114,
-      "win_rate_delta": -0.5799,
-      "mention_count": 11,
-      "sample_quote": "There is a video average [https://www.youtube.com/watch?v=wQCYfKbIkW4](https://www.youtube.com/watch?v=wQCYfKbIkW4) talks about climbing. He pretty much says don't play bad heroes if you're looking to climb.\n\nftFades who has 1k venator games said he had to drop the hero because he couldn't climb to "
+      "overreaction_score": 1.1432,
+      "avg_sentiment": 0.078,
+      "win_rate_delta": -0.4025,
+      "mention_count": 22,
+      "sample_quote": "This might be too edgy of a post so feel free to say otherwise.\n\nI don't know why but I had this really weird idea of adding a telepath to the game and I thought about it and realized the troubadour would be a great fit because he reminds me of a very similar character from Baldurs Gate 3, the Dark "
     }
   }
 }
