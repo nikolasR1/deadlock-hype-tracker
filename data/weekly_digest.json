@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-18T11:43:51.920489Z",
-  "computed_at": "2026-12-18",
+  "generated_at": "2026-12-19T11:11:17.411847Z",
+  "computed_at": "2026-12-19",
   "top_anomalies": [
     {
       "hero_name": "Warden",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.3802,
-      "avg_sentiment": 0.2933,
-      "win_rate_delta": -0.596,
-      "mention_count": 22,
-      "sample_quote": "A friend of mine got me into it. He recommended Warden and Venator as beginner friendly characters but they didn’t click with me fully. I liked Venator but Warden was okay. So I told him what I was looking for when he recommended me Victor. I still play him to this day quite alot with Dynamo.\n\nThan "
+      "overreaction_score": 3.4641,
+      "avg_sentiment": 0.4355,
+      "win_rate_delta": -0.4301,
+      "mention_count": 17,
+      "sample_quote": "Rem at his best can skyrocket the more carry characters and apply pressure on the map with helpers this build helps shut down enemies who are doing well while also healing your team. This build is really nice for competitive play or duoing where your team is comming. If you want to carry for funsies"
     },
     {
-      "hero_name": "Dynamo",
-      "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.9846,
-      "avg_sentiment": -0.1704,
-      "win_rate_delta": 0.2884,
-      "mention_count": 36,
-      "sample_quote": "Sometimes you have to make igl calls to win the game tbh, like you don’t have to be a dick to anyone but I’ve found in a lot of matches i just have to suggest midboss, rift or a push at the correct times and people will usually show up if you just respectfully remind them a couple of times. Even idi"
+      "hero_name": "Rat King",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 3.3865,
+      "avg_sentiment": 0.6621,
+      "win_rate_delta": -0.0025,
+      "mention_count": 11,
+      "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
     },
     {
       "hero_name": "Venator",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.9555,
-      "avg_sentiment": 0.34,
-      "win_rate_delta": -0.3627,
+      "overreaction_score": 2.7818,
+      "avg_sentiment": 0.4072,
+      "win_rate_delta": -0.2881,
       "mention_count": 23,
-      "sample_quote": "This might be too edgy of a post so feel free to say otherwise.\n\nI don't know why but I had this really weird idea of adding a telepath to the game and I thought about it and realized the troubadour would be a great fit because he reminds me of a very similar character from Baldurs Gate 3, the Dark "
+      "sample_quote": "Hi everyone, i noticed yall were doing deadlock OC concepts and wanted to share my own. If this post does well i'll probably make a splash art concept and more dialogue for Phoebe!\n\nThe concept- mundane plus mystical\n\nA muckraker + minotaur with light powers (think like how the Greek Gods Helios and"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Calico",
+      "hero_name": "Sinclair",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -1.0662,
-      "avg_sentiment": -0.0458,
-      "win_rate_delta": -0.0121,
-      "mention_count": 19,
-      "sample_quote": "This might be too edgy of a post so feel free to say otherwise.\n\nI don't know why but I had this really weird idea of adding a telepath to the game and I thought about it and realized the troubadour would be a great fit because he reminds me of a very similar character from Baldurs Gate 3, the Dark "
+      "overreaction_score": -1.6533,
+      "avg_sentiment": -0.1003,
+      "win_rate_delta": 0.0561,
+      "mention_count": 11,
+      "sample_quote": "i had a game as sinclair where i had to face a mina with wings on round 3 (we won the first two rounds)\n\nby round 5, i spent two slots for curse and knockdown and my teammates also got knockdown, but that mina simply cannot be brought down simply because she has dispel and counterspell\n\nlegendary it"
     },
     "Sleeper Buff": {
-      "hero_name": "Dynamo",
+      "hero_name": "Lash",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.9846,
-      "avg_sentiment": -0.1704,
-      "win_rate_delta": 0.2884,
-      "mention_count": 36,
+      "overreaction_score": -2.4179,
+      "avg_sentiment": 0.0667,
+      "win_rate_delta": 0.571,
+      "mention_count": 41,
       "sample_quote": "Sometimes you have to make igl calls to win the game tbh, like you don’t have to be a dick to anyone but I’ve found in a lot of matches i just have to suggest midboss, rift or a push at the correct times and people will usually show up if you just respectfully remind them a couple of times. Even idi"
     },
     "Justified Hype": {
       "hero_name": "Warden",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.3802,
-      "avg_sentiment": 0.2933,
-      "win_rate_delta": -0.596,
-      "mention_count": 22,
-      "sample_quote": "A friend of mine got me into it. He recommended Warden and Venator as beginner friendly characters but they didn’t click with me fully. I liked Venator but Warden was okay. So I told him what I was looking for when he recommended me Victor. I still play him to this day quite alot with Dynamo.\n\nThan "
+      "overreaction_score": 3.4641,
+      "avg_sentiment": 0.4355,
+      "win_rate_delta": -0.4301,
+      "mention_count": 17,
+      "sample_quote": "Rem at his best can skyrocket the more carry characters and apply pressure on the map with helpers this build helps shut down enemies who are doing well while also healing your team. This build is really nice for competitive play or duoing where your team is comming. If you want to carry for funsies"
     },
     "Legitimately Gutted": {
-      "hero_name": "The Doorman",
+      "hero_name": "Mirage",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 1.1432,
-      "avg_sentiment": 0.078,
-      "win_rate_delta": -0.4025,
-      "mention_count": 22,
-      "sample_quote": "This might be too edgy of a post so feel free to say otherwise.\n\nI don't know why but I had this really weird idea of adding a telepath to the game and I thought about it and realized the troubadour would be a great fit because he reminds me of a very similar character from Baldurs Gate 3, the Dark "
+      "overreaction_score": 1.5142,
+      "avg_sentiment": -0.0487,
+      "win_rate_delta": -0.7462,
+      "mention_count": 9,
+      "sample_quote": "There is a video average [https://www.youtube.com/watch?v=wQCYfKbIkW4](https://www.youtube.com/watch?v=wQCYfKbIkW4) talks about climbing. He pretty much says don't play bad heroes if you're looking to climb.\n\nftFades who has 1k venator games said he had to drop the hero because he couldn't climb to "
     }
   }
 }
