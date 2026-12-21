@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-20T11:19:46.197456Z",
-  "computed_at": "2026-12-20",
+  "generated_at": "2026-12-21T13:44:20.031830Z",
+  "computed_at": "2026-12-21",
   "top_anomalies": [
-    {
-      "hero_name": "Apollo",
-      "quadrant": "Sleeper Buff",
-      "overreaction_score": -4.1568,
-      "avg_sentiment": -0.1865,
-      "win_rate_delta": 0.8168,
-      "mention_count": 8,
-      "sample_quote": "Nothing wrong with her- she's just sauceless. Same deal with Apollo and why he fell to last place during the January vote. I'm genuinely shocked she made it in before Nurse Harrow.\n\nHer 3 had some balance issues at launch due to its LoS detection being coded wrong. It's been fixed.  \nThat said, if i"
-    },
     {
       "hero_name": "Rat King",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.8122,
-      "avg_sentiment": 0.5451,
-      "win_rate_delta": -0.0918,
+      "overreaction_score": 3.4954,
+      "avg_sentiment": 0.5185,
+      "win_rate_delta": -0.1588,
       "mention_count": 6,
-      "sample_quote": "not exactly a certain video but I would suggest Deathy on YouTube. He has some guides for beginners which would help you. You have to understand that your teammates just like the enemy members did not know wtf was happening and the enemy just got lucky. Like based on the items I can tell Rem/graves/"
+      "sample_quote": "I humbly recommend playing more Street Brawl to take some of the pressure off. I see you tried a couple games, but you probably could have gotten in another like... 16+ in the time you played the 5 standard games that followed. \n\nI know it's the unbalanced RNG option where a handful of characters do"
+    },
+    {
+      "hero_name": "Apollo",
+      "quadrant": "Sleeper Buff",
+      "overreaction_score": -3.2006,
+      "avg_sentiment": -0.0153,
+      "win_rate_delta": 0.7963,
+      "mention_count": 9,
+      "sample_quote": "Nothing wrong with her- she's just sauceless. Same deal with Apollo and why he fell to last place during the January vote. I'm genuinely shocked she made it in before Nurse Harrow.\n\nHer 3 had some balance issues at launch due to its LoS detection being coded wrong. It's been fixed.  \nThat said, if i"
     },
     {
       "hero_name": "Warden",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.7898,
-      "avg_sentiment": 0.4355,
-      "win_rate_delta": -0.2548,
-      "mention_count": 17,
-      "sample_quote": "Rem at his best can skyrocket the more carry characters and apply pressure on the map with helpers this build helps shut down enemies who are doing well while also healing your team. This build is really nice for competitive play or duoing where your team is comming. If you want to carry for funsies"
+      "overreaction_score": 3.1488,
+      "avg_sentiment": 0.4572,
+      "win_rate_delta": -0.1638,
+      "mention_count": 7,
+      "sample_quote": "A friend of mine got me into it. He recommended Warden and Venator as beginner friendly characters but they didn’t click with me fully. I liked Venator but Warden was okay. So I told him what I was looking for when he recommended me Victor. I still play him to this day quite alot with Dynamo.\n\nThan "
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Bebop",
+      "hero_name": "Holliday",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -0.817,
-      "avg_sentiment": -0.1013,
-      "win_rate_delta": -0.0295,
-      "mention_count": 27,
-      "sample_quote": "I see so many people defending the fact that bebop isn’t broken but they only seem to cite that his winrate falls off in low elo. But the thing is he’s got a pretty consistently high winrate from what I can see throughout most of the elos in the game, despite being lower than average. My main issue "
+      "overreaction_score": -2.0524,
+      "avg_sentiment": -0.3081,
+      "win_rate_delta": 0.0095,
+      "mention_count": 2,
+      "sample_quote": "I just finished a game and at one point, I panic parried right as I was about to die and an enemy Holliday did a light melee above me to hit their barrel at me. It counted as a parry (which looking at their pov it did look kinda funky because they were above me). They then went into the chat and sta"
     },
     "Sleeper Buff": {
       "hero_name": "Apollo",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -4.1568,
-      "avg_sentiment": -0.1865,
-      "win_rate_delta": 0.8168,
-      "mention_count": 8,
+      "overreaction_score": -3.2006,
+      "avg_sentiment": -0.0153,
+      "win_rate_delta": 0.7963,
+      "mention_count": 9,
       "sample_quote": "Nothing wrong with her- she's just sauceless. Same deal with Apollo and why he fell to last place during the January vote. I'm genuinely shocked she made it in before Nurse Harrow.\n\nHer 3 had some balance issues at launch due to its LoS detection being coded wrong. It's been fixed.  \nThat said, if i"
     },
     "Justified Hype": {
       "hero_name": "Rat King",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.8122,
-      "avg_sentiment": 0.5451,
-      "win_rate_delta": -0.0918,
+      "overreaction_score": 3.4954,
+      "avg_sentiment": 0.5185,
+      "win_rate_delta": -0.1588,
       "mention_count": 6,
-      "sample_quote": "not exactly a certain video but I would suggest Deathy on YouTube. He has some guides for beginners which would help you. You have to understand that your teammates just like the enemy members did not know wtf was happening and the enemy just got lucky. Like based on the items I can tell Rem/graves/"
+      "sample_quote": "I humbly recommend playing more Street Brawl to take some of the pressure off. I see you tried a couple games, but you probably could have gotten in another like... 16+ in the time you played the 5 standard games that followed. \n\nI know it's the unbalanced RNG option where a handful of characters do"
     },
     "Legitimately Gutted": {
-      "hero_name": "Holliday",
+      "hero_name": "Mirage",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": -1.6956,
-      "avg_sentiment": -0.3081,
-      "win_rate_delta": -0.0922,
-      "mention_count": 2,
-      "sample_quote": "I just finished a game and at one point, I panic parried right as I was about to die and an enemy Holliday did a light melee above me to hit their barrel at me. It counted as a parry (which looking at their pov it did look kinda funky because they were above me). They then went into the chat and sta"
+      "overreaction_score": 2.5114,
+      "avg_sentiment": 0.0519,
+      "win_rate_delta": -0.6475,
+      "mention_count": 9,
+      "sample_quote": "Don't get me wrong, I enjoy the game a lot even if I suck, the addiction has already crept in, but I feel so bad playing underwhelmingly. I don't want to dissapoint my teammates. In the stat screen after the battle it seems I'm almost always last or very low in damage both to players and objective.\n"
     }
   }
 }
