@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-21T13:44:20.031830Z",
-  "computed_at": "2026-12-21",
+  "generated_at": "2026-12-22T13:13:20.293934Z",
+  "computed_at": "2026-12-22",
   "top_anomalies": [
-    {
-      "hero_name": "Rat King",
-      "quadrant": "Justified Hype",
-      "overreaction_score": 3.4954,
-      "avg_sentiment": 0.5185,
-      "win_rate_delta": -0.1588,
-      "mention_count": 6,
-      "sample_quote": "I humbly recommend playing more Street Brawl to take some of the pressure off. I see you tried a couple games, but you probably could have gotten in another like... 16+ in the time you played the 5 standard games that followed. \n\nI know it's the unbalanced RNG option where a handful of characters do"
-    },
     {
       "hero_name": "Apollo",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -3.2006,
-      "avg_sentiment": -0.0153,
-      "win_rate_delta": 0.7963,
-      "mention_count": 9,
+      "overreaction_score": -3.5072,
+      "avg_sentiment": 0.0236,
+      "win_rate_delta": 0.8263,
+      "mention_count": 7,
       "sample_quote": "Nothing wrong with her- she's just sauceless. Same deal with Apollo and why he fell to last place during the January vote. I'm genuinely shocked she made it in before Nurse Harrow.\n\nHer 3 had some balance issues at launch due to its LoS detection being coded wrong. It's been fixed.  \nThat said, if i"
     },
     {
-      "hero_name": "Warden",
+      "hero_name": "Holliday",
+      "quadrant": "Legitimately Gutted",
+      "overreaction_score": -3.3163,
+      "avg_sentiment": -0.9774,
+      "win_rate_delta": -0.1055,
+      "mention_count": 1,
+      "sample_quote": "I just finished a game and at one point, I panic parried right as I was about to die and an enemy Holliday did a light melee above me to hit their barrel at me. It counted as a parry (which looking at their pov it did look kinda funky because they were above me). They then went into the chat and sta"
+    },
+    {
+      "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.1488,
-      "avg_sentiment": 0.4572,
-      "win_rate_delta": -0.1638,
-      "mention_count": 7,
-      "sample_quote": "A friend of mine got me into it. He recommended Warden and Venator as beginner friendly characters but they didn’t click with me fully. I liked Venator but Warden was okay. So I told him what I was looking for when he recommended me Victor. I still play him to this day quite alot with Dynamo.\n\nThan "
+      "overreaction_score": 3.2051,
+      "avg_sentiment": 0.9178,
+      "win_rate_delta": -0.0612,
+      "mention_count": 1,
+      "sample_quote": "I played a few games as infernus to get a handle on the game but then I moved to Kelvin because I liked the ice bridge and his beam was fun. I haven’t played him in a While but I’m getting back into him"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Holliday",
+      "hero_name": "Violet",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -2.0524,
-      "avg_sentiment": -0.3081,
-      "win_rate_delta": 0.0095,
-      "mention_count": 2,
-      "sample_quote": "I just finished a game and at one point, I panic parried right as I was about to die and an enemy Holliday did a light melee above me to hit their barrel at me. It counted as a parry (which looking at their pov it did look kinda funky because they were above me). They then went into the chat and sta"
+      "overreaction_score": -0.8813,
+      "avg_sentiment": -0.0602,
+      "win_rate_delta": 0.0961,
+      "mention_count": 13,
+      "sample_quote": "Nothing wrong with her- she's just sauceless. Same deal with Apollo and why he fell to last place during the January vote. I'm genuinely shocked she made it in before Nurse Harrow.\n\nHer 3 had some balance issues at launch due to its LoS detection being coded wrong. It's been fixed.  \nThat said, if i"
     },
     "Sleeper Buff": {
       "hero_name": "Apollo",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -3.2006,
-      "avg_sentiment": -0.0153,
-      "win_rate_delta": 0.7963,
-      "mention_count": 9,
+      "overreaction_score": -3.5072,
+      "avg_sentiment": 0.0236,
+      "win_rate_delta": 0.8263,
+      "mention_count": 7,
       "sample_quote": "Nothing wrong with her- she's just sauceless. Same deal with Apollo and why he fell to last place during the January vote. I'm genuinely shocked she made it in before Nurse Harrow.\n\nHer 3 had some balance issues at launch due to its LoS detection being coded wrong. It's been fixed.  \nThat said, if i"
     },
     "Justified Hype": {
-      "hero_name": "Rat King",
+      "hero_name": "Kelvin",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.4954,
-      "avg_sentiment": 0.5185,
-      "win_rate_delta": -0.1588,
-      "mention_count": 6,
-      "sample_quote": "I humbly recommend playing more Street Brawl to take some of the pressure off. I see you tried a couple games, but you probably could have gotten in another like... 16+ in the time you played the 5 standard games that followed. \n\nI know it's the unbalanced RNG option where a handful of characters do"
+      "overreaction_score": 3.2051,
+      "avg_sentiment": 0.9178,
+      "win_rate_delta": -0.0612,
+      "mention_count": 1,
+      "sample_quote": "I played a few games as infernus to get a handle on the game but then I moved to Kelvin because I liked the ice bridge and his beam was fun. I haven’t played him in a While but I’m getting back into him"
     },
     "Legitimately Gutted": {
-      "hero_name": "Mirage",
+      "hero_name": "Holliday",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 2.5114,
-      "avg_sentiment": 0.0519,
-      "win_rate_delta": -0.6475,
-      "mention_count": 9,
-      "sample_quote": "Don't get me wrong, I enjoy the game a lot even if I suck, the addiction has already crept in, but I feel so bad playing underwhelmingly. I don't want to dissapoint my teammates. In the stat screen after the battle it seems I'm almost always last or very low in damage both to players and objective.\n"
+      "overreaction_score": -3.3163,
+      "avg_sentiment": -0.9774,
+      "win_rate_delta": -0.1055,
+      "mention_count": 1,
+      "sample_quote": "I just finished a game and at one point, I panic parried right as I was about to die and an enemy Holliday did a light melee above me to hit their barrel at me. It counted as a parry (which looking at their pov it did look kinda funky because they were above me). They then went into the chat and sta"
     }
   }
 }
