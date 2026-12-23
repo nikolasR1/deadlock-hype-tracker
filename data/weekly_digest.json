@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-22T13:13:20.293934Z",
-  "computed_at": "2026-12-22",
+  "generated_at": "2026-12-23T12:56:40.083836Z",
+  "computed_at": "2026-12-23",
   "top_anomalies": [
     {
       "hero_name": "Apollo",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -3.5072,
-      "avg_sentiment": 0.0236,
-      "win_rate_delta": 0.8263,
-      "mention_count": 7,
+      "overreaction_score": -4.3234,
+      "avg_sentiment": -0.2839,
+      "win_rate_delta": 0.8262,
+      "mention_count": 4,
       "sample_quote": "Nothing wrong with her- she's just sauceless. Same deal with Apollo and why he fell to last place during the January vote. I'm genuinely shocked she made it in before Nurse Harrow.\n\nHer 3 had some balance issues at launch due to its LoS detection being coded wrong. It's been fixed.  \nThat said, if i"
     },
     {
       "hero_name": "Holliday",
-      "quadrant": "Legitimately Gutted",
-      "overreaction_score": -3.3163,
+      "quadrant": "Placebo Nerf",
+      "overreaction_score": -2.9563,
       "avg_sentiment": -0.9774,
-      "win_rate_delta": -0.1055,
+      "win_rate_delta": -0.011,
       "mention_count": 1,
       "sample_quote": "I just finished a game and at one point, I panic parried right as I was about to die and an enemy Holliday did a light melee above me to hit their barrel at me. It counted as a parry (which looking at their pov it did look kinda funky because they were above me). They then went into the chat and sta"
     },
     {
-      "hero_name": "Kelvin",
-      "quadrant": "Justified Hype",
-      "overreaction_score": 3.2051,
-      "avg_sentiment": 0.9178,
-      "win_rate_delta": -0.0612,
-      "mention_count": 1,
-      "sample_quote": "I played a few games as infernus to get a handle on the game but then I moved to Kelvin because I liked the ice bridge and his beam was fun. I haven’t played him in a While but I’m getting back into him"
+      "hero_name": "Ivy",
+      "quadrant": "Sleeper Buff",
+      "overreaction_score": -2.7729,
+      "avg_sentiment": -0.6761,
+      "win_rate_delta": 0.1718,
+      "mention_count": 3,
+      "sample_quote": "Omnicharge stuns are literally unplayable against. Have you seen Omnicharge Ivy?\n\nBut even so, other players can still DAMAGE the person with Omnicharge or Runed Gauntlets, and you even might be able to avoid Unstable Concoction. But there's ACTUALLY jack fucking shit you can do about somebody with "
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Violet",
+      "hero_name": "Holliday",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -0.8813,
-      "avg_sentiment": -0.0602,
-      "win_rate_delta": 0.0961,
-      "mention_count": 13,
-      "sample_quote": "Nothing wrong with her- she's just sauceless. Same deal with Apollo and why he fell to last place during the January vote. I'm genuinely shocked she made it in before Nurse Harrow.\n\nHer 3 had some balance issues at launch due to its LoS detection being coded wrong. It's been fixed.  \nThat said, if i"
+      "overreaction_score": -2.9563,
+      "avg_sentiment": -0.9774,
+      "win_rate_delta": -0.011,
+      "mention_count": 1,
+      "sample_quote": "I just finished a game and at one point, I panic parried right as I was about to die and an enemy Holliday did a light melee above me to hit their barrel at me. It counted as a parry (which looking at their pov it did look kinda funky because they were above me). They then went into the chat and sta"
     },
     "Sleeper Buff": {
       "hero_name": "Apollo",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -3.5072,
-      "avg_sentiment": 0.0236,
-      "win_rate_delta": 0.8263,
-      "mention_count": 7,
+      "overreaction_score": -4.3234,
+      "avg_sentiment": -0.2839,
+      "win_rate_delta": 0.8262,
+      "mention_count": 4,
       "sample_quote": "Nothing wrong with her- she's just sauceless. Same deal with Apollo and why he fell to last place during the January vote. I'm genuinely shocked she made it in before Nurse Harrow.\n\nHer 3 had some balance issues at launch due to its LoS detection being coded wrong. It's been fixed.  \nThat said, if i"
     },
     "Justified Hype": {
-      "hero_name": "Kelvin",
+      "hero_name": "Calico",
       "quadrant": "Justified Hype",
-      "overreaction_score": 3.2051,
-      "avg_sentiment": 0.9178,
-      "win_rate_delta": -0.0612,
-      "mention_count": 1,
-      "sample_quote": "I played a few games as infernus to get a handle on the game but then I moved to Kelvin because I liked the ice bridge and his beam was fun. I haven’t played him in a While but I’m getting back into him"
+      "overreaction_score": 2.5687,
+      "avg_sentiment": 0.4801,
+      "win_rate_delta": -0.2057,
+      "mention_count": 3,
+      "sample_quote": "Intended mechanic.\n\nHappens with Calico Ult, Yamato Ult, Stone Form, and  E-shift if timed perfectly."
     },
     "Legitimately Gutted": {
-      "hero_name": "Holliday",
+      "hero_name": "Grey Talon",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": -3.3163,
-      "avg_sentiment": -0.9774,
-      "win_rate_delta": -0.1055,
-      "mention_count": 1,
-      "sample_quote": "I just finished a game and at one point, I panic parried right as I was about to die and an enemy Holliday did a light melee above me to hit their barrel at me. It counted as a parry (which looking at their pov it did look kinda funky because they were above me). They then went into the chat and sta"
+      "overreaction_score": 1.3479,
+      "avg_sentiment": 0.0,
+      "win_rate_delta": -0.281,
+      "mention_count": 0,
+      "sample_quote": ""
     }
   }
 }
