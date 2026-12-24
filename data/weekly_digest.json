@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-23T12:56:40.083836Z",
-  "computed_at": "2026-12-23",
+  "generated_at": "2026-12-24T13:03:09.246402Z",
+  "computed_at": "2026-12-24",
   "top_anomalies": [
     {
-      "hero_name": "Apollo",
+      "hero_name": "Vyper",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -4.3234,
-      "avg_sentiment": -0.2839,
-      "win_rate_delta": 0.8262,
-      "mention_count": 4,
-      "sample_quote": "Nothing wrong with her- she's just sauceless. Same deal with Apollo and why he fell to last place during the January vote. I'm genuinely shocked she made it in before Nurse Harrow.\n\nHer 3 had some balance issues at launch due to its LoS detection being coded wrong. It's been fixed.  \nThat said, if i"
+      "overreaction_score": -3.9556,
+      "avg_sentiment": -0.3305,
+      "win_rate_delta": 0.8255,
+      "mention_count": 2,
+      "sample_quote": "I personally feel like they rly punish people in soloQ\n\nI personally can not track every single enemy that might still have a boost and what i mean by that is: Lets say my team is fighting on green 4v5 and i can not join because it would he to late so i rather push a walker with another teammate and"
     },
     {
-      "hero_name": "Holliday",
-      "quadrant": "Placebo Nerf",
-      "overreaction_score": -2.9563,
-      "avg_sentiment": -0.9774,
-      "win_rate_delta": -0.011,
+      "hero_name": "Nurse Harrow",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 3.0993,
+      "avg_sentiment": 0.9661,
+      "win_rate_delta": -0.1487,
       "mention_count": 1,
-      "sample_quote": "I just finished a game and at one point, I panic parried right as I was about to die and an enemy Holliday did a light melee above me to hit their barrel at me. It counted as a parry (which looking at their pov it did look kinda funky because they were above me). They then went into the chat and sta"
+      "sample_quote": "Title. I've just started playing. I did a bunch of street brawl and got decent results as Rem and Harrow, then went into standard and really struggled. Tbf, I'm pretty good at not dying. But my soul count is always the lowest, I get lost on the map and frequently don't know what to do with myself. I"
     },
     {
-      "hero_name": "Ivy",
-      "quadrant": "Sleeper Buff",
-      "overreaction_score": -2.7729,
-      "avg_sentiment": -0.6761,
-      "win_rate_delta": 0.1718,
-      "mention_count": 3,
-      "sample_quote": "Omnicharge stuns are literally unplayable against. Have you seen Omnicharge Ivy?\n\nBut even so, other players can still DAMAGE the person with Omnicharge or Runed Gauntlets, and you even might be able to avoid Unstable Concoction. But there's ACTUALLY jack fucking shit you can do about somebody with "
+      "hero_name": "Graves",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 2.7986,
+      "avg_sentiment": 0.5813,
+      "win_rate_delta": -0.3078,
+      "mention_count": 1,
+      "sample_quote": "They look pretty cool in anime style. I need more deadlock characters in anime style\n\n[here’s a link to the artist’s profile](https://x.com/kawaguti_kappa?s=21) since all the drawings are the most recent.  \n[Mina](https://x.com/kawaguti_kappa/status/2130212774714495358?a=voZBUt0unskTqhZGaAM&s=46)  \n"
     }
   ],
   "top_by_quadrant": {
     "Placebo Nerf": {
-      "hero_name": "Holliday",
+      "hero_name": "Victor",
       "quadrant": "Placebo Nerf",
-      "overreaction_score": -2.9563,
-      "avg_sentiment": -0.9774,
-      "win_rate_delta": -0.011,
-      "mention_count": 1,
-      "sample_quote": "I just finished a game and at one point, I panic parried right as I was about to die and an enemy Holliday did a light melee above me to hit their barrel at me. It counted as a parry (which looking at their pov it did look kinda funky because they were above me). They then went into the chat and sta"
+      "overreaction_score": -1.9947,
+      "avg_sentiment": -0.7393,
+      "win_rate_delta": 0.0865,
+      "mention_count": 3,
+      "sample_quote": "I'm starting to main Victor, as I really like his kit. I notice a TON of Victors buy refresher, for obvious reasons, but I didn't like it that much when I tried it in a few games.\n\nFor being a 6400 item, it offers absolutely nothing but another available death. With transcendent cooldown, your ult c"
     },
     "Sleeper Buff": {
-      "hero_name": "Apollo",
+      "hero_name": "Vyper",
       "quadrant": "Sleeper Buff",
-      "overreaction_score": -4.3234,
-      "avg_sentiment": -0.2839,
-      "win_rate_delta": 0.8262,
-      "mention_count": 4,
-      "sample_quote": "Nothing wrong with her- she's just sauceless. Same deal with Apollo and why he fell to last place during the January vote. I'm genuinely shocked she made it in before Nurse Harrow.\n\nHer 3 had some balance issues at launch due to its LoS detection being coded wrong. It's been fixed.  \nThat said, if i"
+      "overreaction_score": -3.9556,
+      "avg_sentiment": -0.3305,
+      "win_rate_delta": 0.8255,
+      "mention_count": 2,
+      "sample_quote": "I personally feel like they rly punish people in soloQ\n\nI personally can not track every single enemy that might still have a boost and what i mean by that is: Lets say my team is fighting on green 4v5 and i can not join because it would he to late so i rather push a walker with another teammate and"
     },
     "Justified Hype": {
-      "hero_name": "Calico",
+      "hero_name": "Nurse Harrow",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.5687,
-      "avg_sentiment": 0.4801,
-      "win_rate_delta": -0.2057,
-      "mention_count": 3,
-      "sample_quote": "Intended mechanic.\n\nHappens with Calico Ult, Yamato Ult, Stone Form, and  E-shift if timed perfectly."
+      "overreaction_score": 3.0993,
+      "avg_sentiment": 0.9661,
+      "win_rate_delta": -0.1487,
+      "mention_count": 1,
+      "sample_quote": "Title. I've just started playing. I did a bunch of street brawl and got decent results as Rem and Harrow, then went into standard and really struggled. Tbf, I'm pretty good at not dying. But my soul count is always the lowest, I get lost on the map and frequently don't know what to do with myself. I"
     },
     "Legitimately Gutted": {
-      "hero_name": "Grey Talon",
+      "hero_name": "Dynamo",
       "quadrant": "Legitimately Gutted",
-      "overreaction_score": 1.3479,
-      "avg_sentiment": 0.0,
-      "win_rate_delta": -0.281,
-      "mention_count": 0,
-      "sample_quote": ""
+      "overreaction_score": -1.6755,
+      "avg_sentiment": -0.9169,
+      "win_rate_delta": -0.1013,
+      "mention_count": 1,
+      "sample_quote": "I like Scourge on some of the heroes I play, but I don't see it purchased very often. I'm not the highest ELO (Sentinel V) so maybe I'm buying some terrible item but I didn't think so.\n\nI usually tend to buy in on spirit-based builds that get up close to people. I've got a torment pulse spirit damag"
     }
   }
 }
