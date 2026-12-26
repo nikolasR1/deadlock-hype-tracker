@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-25T12:53:36.602190Z",
-  "computed_at": "2026-12-25",
+  "generated_at": "2026-12-26T12:09:53.592450Z",
+  "computed_at": "2026-12-26",
   "top_anomalies": [
     {
       "hero_name": "Vyper",
       "quadrant": "Justified Hype",
-      "overreaction_score": -3.15,
+      "overreaction_score": -2.5762,
       "avg_sentiment": 0.0,
-      "win_rate_delta": 0.9266,
+      "win_rate_delta": 0.9119,
+      "mention_count": 0,
+      "sample_quote": ""
+    },
+    {
+      "hero_name": "Mirage",
+      "quadrant": "Justified Hype",
+      "overreaction_score": -2.1814,
+      "avg_sentiment": 0.0,
+      "win_rate_delta": 0.7814,
       "mention_count": 0,
       "sample_quote": ""
     },
     {
       "hero_name": "Seven",
       "quadrant": "Justified Hype",
-      "overreaction_score": 1.9166,
+      "overreaction_score": 1.7789,
       "avg_sentiment": 0.0,
-      "win_rate_delta": -0.4747,
-      "mention_count": 0,
-      "sample_quote": ""
-    },
-    {
-      "hero_name": "Apollo",
-      "quadrant": "Justified Hype",
-      "overreaction_score": -1.859,
-      "avg_sentiment": 0.0,
-      "win_rate_delta": 0.5695,
+      "win_rate_delta": -0.5279,
       "mention_count": 0,
       "sample_quote": ""
     }
@@ -34,9 +34,9 @@
     "Justified Hype": {
       "hero_name": "Vyper",
       "quadrant": "Justified Hype",
-      "overreaction_score": -3.15,
+      "overreaction_score": -2.5762,
       "avg_sentiment": 0.0,
-      "win_rate_delta": 0.9266,
+      "win_rate_delta": 0.9119,
       "mention_count": 0,
       "sample_quote": ""
     }
