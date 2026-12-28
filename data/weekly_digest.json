@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-27T12:24:06.907648Z",
-  "computed_at": "2026-12-27",
+  "generated_at": "2026-12-28T15:06:49.000857Z",
+  "computed_at": "2026-12-28",
   "top_anomalies": [
-    {
-      "hero_name": "Mirage",
-      "quadrant": "Justified Hype",
-      "overreaction_score": -2.233,
-      "avg_sentiment": 0.0,
-      "win_rate_delta": 0.834,
-      "mention_count": 0,
-      "sample_quote": ""
-    },
-    {
-      "hero_name": "Celeste",
-      "quadrant": "Justified Hype",
-      "overreaction_score": -1.925,
-      "avg_sentiment": 0.0,
-      "win_rate_delta": 0.727,
-      "mention_count": 0,
-      "sample_quote": ""
-    },
     {
       "hero_name": "Vyper",
       "quadrant": "Justified Hype",
-      "overreaction_score": -1.8569,
+      "overreaction_score": -2.0018,
       "avg_sentiment": 0.0,
-      "win_rate_delta": 0.7034,
+      "win_rate_delta": 0.7631,
+      "mention_count": 0,
+      "sample_quote": ""
+    },
+    {
+      "hero_name": "Mirage",
+      "quadrant": "Justified Hype",
+      "overreaction_score": -1.9717,
+      "avg_sentiment": 0.0,
+      "win_rate_delta": 0.7523,
+      "mention_count": 0,
+      "sample_quote": ""
+    },
+    {
+      "hero_name": "Seven",
+      "quadrant": "Justified Hype",
+      "overreaction_score": 1.8941,
+      "avg_sentiment": 0.0,
+      "win_rate_delta": -0.6347,
       "mention_count": 0,
       "sample_quote": ""
     }
   ],
   "top_by_quadrant": {
     "Justified Hype": {
-      "hero_name": "Mirage",
+      "hero_name": "Vyper",
       "quadrant": "Justified Hype",
-      "overreaction_score": -2.233,
+      "overreaction_score": -2.0018,
       "avg_sentiment": 0.0,
-      "win_rate_delta": 0.834,
+      "win_rate_delta": 0.7631,
       "mention_count": 0,
       "sample_quote": ""
     }
