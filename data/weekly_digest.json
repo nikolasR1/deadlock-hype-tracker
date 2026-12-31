@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-30T13:26:04.974270Z",
-  "computed_at": "2026-12-30",
+  "generated_at": "2026-12-31T13:44:05.284845Z",
+  "computed_at": "2026-12-31",
   "top_anomalies": [
     {
-      "hero_name": "Seven",
+      "hero_name": "Lash",
       "quadrant": "Justified Hype",
-      "overreaction_score": 1.9511,
+      "overreaction_score": -2.4841,
       "avg_sentiment": 0.0,
-      "win_rate_delta": -0.4827,
+      "win_rate_delta": 0.4508,
       "mention_count": 0,
       "sample_quote": ""
     },
     {
-      "hero_name": "Sinclair",
+      "hero_name": "Graves",
       "quadrant": "Justified Hype",
-      "overreaction_score": -1.9137,
+      "overreaction_score": 2.2064,
       "avg_sentiment": 0.0,
-      "win_rate_delta": 0.5244,
+      "win_rate_delta": -0.401,
       "mention_count": 0,
       "sample_quote": ""
     },
     {
-      "hero_name": "Warden",
+      "hero_name": "Deadman Danny",
       "quadrant": "Justified Hype",
-      "overreaction_score": 1.8347,
+      "overreaction_score": 1.9401,
       "avg_sentiment": 0.0,
-      "win_rate_delta": -0.4523,
+      "win_rate_delta": -0.3526,
       "mention_count": 0,
       "sample_quote": ""
     }
   ],
   "top_by_quadrant": {
     "Justified Hype": {
-      "hero_name": "Seven",
+      "hero_name": "Lash",
       "quadrant": "Justified Hype",
-      "overreaction_score": 1.9511,
+      "overreaction_score": -2.4841,
       "avg_sentiment": 0.0,
-      "win_rate_delta": -0.4827,
+      "win_rate_delta": 0.4508,
       "mention_count": 0,
       "sample_quote": ""
     }
