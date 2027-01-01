@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-31T13:44:05.284845Z",
-  "computed_at": "2026-12-31",
+  "generated_at": "2027-01-01T14:12:26.648739Z",
+  "computed_at": "2027-01-01",
   "top_anomalies": [
     {
       "hero_name": "Lash",
       "quadrant": "Justified Hype",
-      "overreaction_score": -2.4841,
+      "overreaction_score": -2.9808,
       "avg_sentiment": 0.0,
-      "win_rate_delta": 0.4508,
+      "win_rate_delta": 0.7847,
       "mention_count": 0,
       "sample_quote": ""
     },
     {
-      "hero_name": "Graves",
+      "hero_name": "Mirage",
       "quadrant": "Justified Hype",
-      "overreaction_score": 2.2064,
+      "overreaction_score": 1.9918,
       "avg_sentiment": 0.0,
-      "win_rate_delta": -0.401,
+      "win_rate_delta": -0.5424,
       "mention_count": 0,
       "sample_quote": ""
     },
     {
-      "hero_name": "Deadman Danny",
+      "hero_name": "Dynamo",
       "quadrant": "Justified Hype",
-      "overreaction_score": 1.9401,
+      "overreaction_score": -1.9101,
       "avg_sentiment": 0.0,
-      "win_rate_delta": -0.3526,
+      "win_rate_delta": 0.499,
       "mention_count": 0,
       "sample_quote": ""
     }
@@ -34,9 +34,9 @@
     "Justified Hype": {
       "hero_name": "Lash",
       "quadrant": "Justified Hype",
-      "overreaction_score": -2.4841,
+      "overreaction_score": -2.9808,
       "avg_sentiment": 0.0,
-      "win_rate_delta": 0.4508,
+      "win_rate_delta": 0.7847,
       "mention_count": 0,
       "sample_quote": ""
     }
